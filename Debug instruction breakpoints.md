@@ -4,7 +4,7 @@
 * debug.removeBreakpoint(*memoryAddress*)
 * debug.resume()
 * debug.writeRegisters(*registers*)
-* def callback(self, instructionPointer, registers)
+* def callback(instructionPointer, registers)
 
 *debug.addBreakpoint* sets up an instruction breakpoint at *memoryAddress* and will call your *callback* when hit. The *callback* takes an instruction pointer, and a table of registers as arguments.
 

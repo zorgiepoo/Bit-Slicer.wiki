@@ -3,7 +3,7 @@
 * debug.watchWriteAccesses(*memoryAddress*, *numberOfBytes*, *callback*)
 * debug.watchReadAndWriteAccesses(*memoryAddress*, *numberOfBytes*, *callback*)
 * debug.removeWatchAccesses(*memoryAddress*)
-* def callback(self, dataAddress, instructionAddress, registers)
+* def callback(dataAddress, instructionAddress, registers)
 
 *debug.watchWriteAccesses* and *debug.watchReadAndWriteAccesses* set up a hardware watchpoint to watch for when a value at *memoryAddress* with length *numberOfBytes* is written into, or read & written into, respectively. *numberOfBytes* must be either 1, 2, 4, or 8 if the target is a 64-bit process. Additionally, *memoryAddress* should be byte-aligned according to *numberOfBytes*.
 
