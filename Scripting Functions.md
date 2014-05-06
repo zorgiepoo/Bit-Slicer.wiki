@@ -7,58 +7,6 @@ Here's list of all the methods so far provided:
 
 **Warning: As this is in alpha stage, the API and functions may change.**
 
-###Virtual Memory
-
-* vm.pause()
-* vm.unpause()
-
-Pauses and unpauses the current target process.
-
-Internally, a reference count is used. So if you call *vm.pause()* twice consecutively, then you have to call *vm.unpause()* twice to resume the process.
-
-Raises a *bitslicer.VirtualMemoryError* if pausing or unpausing fails for some unexpected reason.
-
----
-
-* vm.scanByteString(*byteString*)
-* vm.scanBytes(*bytesBuffer*)
-
-Performs a virtual memory byte-array scan and returns a list of memory addresses where the byte-array has a match. Currently, these functions will only return up to the first 1,000 addresses that match. This may or may not later change. The difference between *vm.scanByteString* and *vm.scanBytes* is that the first takes in a byte string (eg: "01 0F 8A") which allows for wildcards (* or ?). The latter takes in a buffer.
-
-Raises a *BufferError* if the *byteString* or *bytesBuffer* has a length of zero or is non-contiguous.
-
-Example:
-```python
-addresses = vm.scanByteString("0? 01 FA 32") #this may take a bit of time
-debug.log(addresses[0]) #assuming len(addresses) > 0
-```
-
----
-
-* vm.base(*partialPath*=None)
-
-Returns the base address of the executable image (the main binary or a dynamic library) in memory whose mapped file path has a suffix *partialPath*. If *partialPath* is not provided or is *None*, then it will return the base address of the main executable.
-
-For instance, if I have a game named Pong that has a library named 'Physics', both vm.base("/Applications/Pong.app/Contents/lib/Physics") and vm.base("/Physics") may return 0x8000 (making up this address). Using the latter call however is more flexible because it isn't completely dependent on where 'Physics' is located in the file system.
-
-Note though that it is possible to run into a collision where executable images in the same process have similar names. For example, vm.base("Tool") will match both vm.base("/usr/bin/Tool") and vm.base("/usr/bin/MyTool") -- here, using "/Tool" may be sufficient to tell them apart.
-
-Raises a *bitslicer.VirtualMemoryError* if the executable image could not be found.
-
-Example:
-```python
-startMenuTitle = vm.readString8(vm.base() + 0x7E1C0)
-```
-
----
-
-* vm.allocate(*memoryAddress*, *numberOfBytes=4096*)
-* vm.deallocate(*memoryAddress*)
-
-Allocates and deallocates memory inside the process. *vm.allocate()* will return a memory address to newly allocated memory. The *numberOfBytes* parameter is optional and defaults to target's page size.
-
-Raises *bitslicer.VirtualMemoryError* if memory could not be allocated or deallocated inside the process.
-
 ### Debugging
 
 * debug.log(*object*)
