@@ -4,6 +4,6 @@ Each page has a memory protection, which are three independent attributes that a
 
 Although not often necessary, Bit Slicer allows one to manually view and alter a page's memory protection.
 
-1. Show Memory Viewer by navigating to *Memory -> Show Memory Viewer*
-2. Optionally select what contents in memory viewer whose protection to change
-3. Change or view the current protection by going to *Memory -> Change Memory Protection* - this will round to the nearest page
+1. Have a search window, the Memory Viewer, or Debugger window open
+2. Optionally select what contents in the window whose protection to change
+3. Change or view the current protection by going to *Memory -> Change Memory Protection* - this will round to the nearest virtual memory page
