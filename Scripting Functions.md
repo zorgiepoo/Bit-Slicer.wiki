@@ -65,8 +65,7 @@ Reads a NULL terminated string (8 or 16 bit) at *memoryAddress*, decodes it usin
 Raises *bitslicer.VirtualMemoryError* if unable to read the number of required bytes at *memoryAddress* or convert the bytes into the specified *encoding*.
 
 Example:
-```
-#!python
+```python
 myString = vm.readString8(0x134FB424)
 myString2 = vm.readString8(0x134FB444, 'ascii')
 ```
