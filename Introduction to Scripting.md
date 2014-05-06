@@ -1,8 +1,6 @@
 ##Scripting - Work in Progress
 Scripting will be introduced in version 1.7. Right now, it's a work-in-progress that you can test out using the latest alpha version.
 
-**Warning: As this is in alpha stage, the API and functions may change.**
-
 ##Purpose
 Scripts allow you to create and run code in order to make modifications (e.g, scanning for memory, modifying values, watching for when data is accessed..)
 

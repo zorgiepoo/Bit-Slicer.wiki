@@ -3,7 +3,9 @@ Most of the methods below can throw a particular exception type on failure. When
 
 Additionally, your script's *finish* method is not guaranteed to be called on error or if it's taking too long to finish (e.g, when performing some sort of intensive operation).
 
-Here's list of all the methods so far provided. Please note that since 1.7 is still in alpha, the behavior of these could change:
+Here's list of all the methods so far provided:
+
+**Warning: As this is in alpha stage, the API and functions may change.**
 
 ###Virtual Memory 
 
@@ -250,7 +252,7 @@ Finally, you can remove watching for accesses by passing the *memoryAddress* you
 Example:
 ```python
 #Watch Data!
-from bitslicer import *
+import bitslicer
 
 LIVES_ADDRESS = 0x1A164
 
