@@ -47,7 +47,7 @@ class Script(object):
 * debug.stepIn(*callback*)
 * debug.stepOver(*callback*)
 * debug.stepOut(*callback*)
-* def callback(self, instructionPointer, registers)
+* def callback(instructionPointer, registers)
 
 Alternatively instead of calling *debug.resume()* from a breakpoint callback, one of these functions can be used. These functions will resume from the breakpoint and will break and invoke the specified *callback* after execution has been stepped.
 
