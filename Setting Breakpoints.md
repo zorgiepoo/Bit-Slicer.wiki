@@ -15,3 +15,15 @@ There are several ways to step through the program once a breakpoint is hit:
 4. **Step out of current function**
 
 Buttons for these actions are located on the Debugger's toolbar. They also have shortcuts found in the Debug menu, as well as global hotkeys that can be configured in Preferences.
+
+##Conditional Breakpoints
+
+Sometimes you may only want to break at a breakpoint if some condition is met, especially for an instruction that may be executed frequently for various different reasons.
+
+Here are examples of valid expressions:
+
+* eax > 4 and eax < 10
+* rbp == 0x140508F
+* vm.readInt8(eax + esi + 0x432) == 1
+
+These expressions are evaluated with Python, and you have access to the methods belonging to the *vm object* as documented in the [[Scripting Functions]] reference. You also have access to the registers that would be displayed in the debugger when a breakpoint hits.
