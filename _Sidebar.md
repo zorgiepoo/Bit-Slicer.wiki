@@ -14,12 +14,12 @@
 
 - [[Memory Viewer]]
 - [[Dumping Memory]]
-- [[Changing Memory Protection]]
+- [[Memory Protection]]
 
 **Debugging**
 
 - [[Watching Variable Accesses]]
-- [[Using the Debugger]]
+- [[Debugger Window]]
 - [[Setting Breakpoints]]
 
 **Scripting**

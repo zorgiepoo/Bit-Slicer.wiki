@@ -1,0 +1,1 @@
+One can pause the running target, and unpause the target at a later time. This option can be found in the Tools menu (*File -> Pause Target*). Alternatively, one can configure a global hotkey in the Preferences, and conveniently invoke the hotkey in-game.
