@@ -42,3 +42,4 @@
 		- [[Code Injection|Debug code injection]]
 		- [[Watching Accesses|Debug watching accesses]]
 		- [[Instruction Breakpoints|Debug instruction breakpoints]]
+		- [[Registering Hotkeys|Debug register hotkeys]]
