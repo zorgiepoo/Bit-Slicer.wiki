@@ -37,7 +37,7 @@
 		- [[Logging|Debug log]]
 		- [[Notifying|Debug notify]]
 		- [[Fetching Symbols|Debug symbols]]
-		- [[Assembling/Disassembling|Debug disassembling and assembling]]
+		- [[Assembler/Disassembler|Debug disassembling and assembling]]
 		- [[Reading/Writing|Debug read and write]]
 		- [[Code Injection|Debug code injection]]
 		- [[Watching Accesses|Debug watching accesses]]
