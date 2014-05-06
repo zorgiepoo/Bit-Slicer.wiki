@@ -26,3 +26,5 @@
 
 - [[Introduction to Scripting]]
 - [[Scripting Functions]]
+	- [[vm.read\*|VM read]]
+	- [[vm.write\*|VM write]]
