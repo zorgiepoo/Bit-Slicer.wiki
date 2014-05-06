@@ -115,8 +115,7 @@ Performs a virtual memory byte-array scan and returns a list of memory addresses
 Raises a *BufferError* if the *byteString* or *bytesBuffer* has a length of zero or is non-contiguous.
 
 Example:
-```
-#!python
+```python
 addresses = vm.scanByteString("0? 01 FA 32") #this may take a bit of time
 debug.log(addresses[0]) #assuming len(addresses) > 0
 ```
@@ -134,8 +133,7 @@ Note though that it is possible to run into a collision where executable images 
 Raises a *bitslicer.VirtualMemoryError* if the executable image could not be found.
 
 Example:
-```
-#!python
+```python
 startMenuTitle = vm.readString8(vm.base() + 0x7E1C0)
 ```
 
@@ -216,8 +214,7 @@ Raises *bitslicer.DebuggerError* if unable to inject code or *BufferError* if bu
 
 Example:
 
-```
-#!python
+```python
 #Inject Useless Code!
 import bitslicer
 
@@ -251,8 +248,7 @@ Finally, you can remove watching for accesses by passing the *memoryAddress* you
 *debug.watchWriteAccesses* and *debug.watchReadAndWriteAccesses* raise *bitslicer.DebuggerError* if a watchpoint could not be added or a *ValueError* if the *callback* is not callable.
 
 Example:
-```
-#!python
+```python
 #Watch Data!
 from bitslicer import *
 
@@ -297,8 +293,7 @@ To remove your breakpoint, call *debug.removeBreakpoint* and pass in the *memory
 *debug.writeRegisters* raises *bitslicer.DebuggerError* if it fails to write the new registers or raises *ValueError* if one of the values in the *registers* dictionary could not be handled.
 
 Example:
-```
-#!python
+```python
 #Instruction Breakpoints!
 import bitslicer
 import struct

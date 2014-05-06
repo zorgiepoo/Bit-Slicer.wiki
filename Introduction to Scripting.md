@@ -16,8 +16,7 @@ Bit Slicer uses Python for writing scripts. Before proceeding further, it may be
 5. Double click on the script variable's value. This will open it a text editor (it will use the one that is associated with python .py files). You will see a template of code already filled out. (Note: the template uses space characters by default for indentation and Python cares a lot about identation.)
 
 Here is the code for reference:
-```
-#!python
+```python
 #Edit Me!
 import bitslicer
 
@@ -42,7 +41,7 @@ If you're unfamiliar with Python and its concept of classes, *self* is basically
 ##Another Example
 
 Here is another more interesting example (this isn't specific to any particular game by the way, and the memory addresses used below are made up):
-```
+```python
 #Increase Speed!
 import bitslicer
 
