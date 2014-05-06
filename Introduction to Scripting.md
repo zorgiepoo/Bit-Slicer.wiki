@@ -74,4 +74,4 @@ This script initially modifies the speed variable, then every 1 second, it incre
 
 Up top I decided to initialize some constants (I didn't have to do this, but I think it's good practice). In *execute* we increment our time accumulator *timePassed* and decrease it once we've waited for *TIME_INTERVAL* seconds. Hopefully the rest of the script is self-explanatory enough.
 
-You may have been noticing two objects that have been being used in these scripts: vm and debug. When Bit Slicer runs your script, it first creates these two objects. vm has a set of methods for actions such as reading, writing, scanning and debug has a set of methods for logging, and utlizing the debugger. See below for a reference.
+You may have been noticing two objects that have been being used in these scripts: vm and debug. When Bit Slicer runs your script, it first creates these two objects. vm has a set of methods for actions such as reading, writing, scanning and debug has a set of methods for logging, and utlizing the debugger. Visit the [[Scripting Functions]] page for reference.
