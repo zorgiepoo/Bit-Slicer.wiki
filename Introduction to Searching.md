@@ -34,13 +34,13 @@ How do I find which variable is the one I'm looking for out of the thousands of 
 2. Search for the changed value
 3. Rinse and repeat
 
-So in my game, I'm going to set the option to 2 lives instead of 5. In Bit Slicer, I change the value to be searched from 5 to 2, and perform another search. I repeat this as many times as necessary until I can no longer eliminate false results.
+So in my game, I'm going to set the option to 1 life instead of 5. In Bit Slicer, I change the value to be searched from 5 to 1, and perform another search. I repeat this as many times as necessary until I can no longer eliminate false results.
 
 ![Found Value](https://dl.dropboxusercontent.com/u/10108199/bitslicer_ss2_new.png)
 
 I found the option for setting the number of lives players start with. In my case, the variable is located at 0x1A164 and it's a 32-bit integer. In this particular case, Bit Slicer is also smart enough to tag a good description to the variable. In the game, the developer named the variable gCharacterLives. 
 
-I happily double click on the variable's value and change it from 2 to 20. The value updates in-game, and I can now have players start with 20 lives. Great!
+I happily double click on the variable's value and change it from 1 to 20. The value updates in-game, and I can now have players start with 20 lives. Great!
 
 ###Data Type Choice
 You may wonder how I knew to choose a 32-bit integer. Well, number of lives doesn't seem like something that would be stored as a floating-point or string, so I eliminated those types. As for how I knew it was 32-bits long, I took a guess. If I failed to find the value I was looking for, I would have tried searching with another data type.
