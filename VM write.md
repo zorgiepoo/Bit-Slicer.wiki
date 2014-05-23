@@ -1,5 +1,7 @@
 #Virtual Memory
 
+Below are functions used to write data into a target process. Note that these functions can only succeed if the address that is being written at resides in a page that has writable [[protection|VM protection]] set.
+
 ##Writing Integral Types
 
 * vm.writeInt8(*memoryAddress*, *value*)

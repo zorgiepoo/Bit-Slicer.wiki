@@ -11,6 +11,7 @@ See below for a list of functions provided so far.
 
 - [[Reading|VM read]]
 - [[Writing|VM write]]
+- [[Changing Protection|VM protection]]
 - [[Pausing|VM pausing and unpausing]]
 - [[Searching|VM scan bytes]]
 - [[Executable Base|VM base]]
