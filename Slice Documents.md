@@ -5,5 +5,5 @@ One can save documents (*command+s*) just like any other OS X application. This 
 
 As a document based application, Bit Slicer brings goodies to Lion (and above) users such as autosaving and versioning.
 
-##Freezing Variables
-Freeze variables (*Tools -> Freeze Variables*) to prevent variable's values from changing. These changes will persist when sending a slice to another user, but the user will have to check the active checkbox on the variable for the freezing to take place.
+##Frozen Variables
+Freeze variables (*Variable -> Freeze Variables*) to prevent variable's values from changing. These changes will persist when sending a slice to another user, but the user will have to check the 'active' checkbox on the variable for the freezing to occur.
