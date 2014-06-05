@@ -39,3 +39,18 @@ Byte Arrays have a slightly different behavior than the other data types. Each b
 If one edits a byte array's value, and adds a space (eg: "00 01 AF "), this will increase the size of the variable by one byte. If one removes the last byte along with the space before it, this will decrease the size by one byte. One can also change the byte array's size by going to Tools -> Edit Variable Size.
 
 Lastly, byte array searches support wildcard characters (? or \*) that could represent anything as a value. For example, one can make a search for 1A ?B CD ?? that could match 1A 0B CD 00, 1A 0B CD 10, 1A 4B CD 3F, etc.
+
+##Endianness
+Byte order, or [endianness](http://en.wikipedia.org/wiki/Endianness), determines how bytes are ordered to represent a value for a data type. The different types of endianness are big and little. Endianness affects all data types except for 8-bit integers and 8-bit strings (since data is grouped by single bytes) and byte arrays (since order is specified).
+
+For example, a 32-bit integer with a value of 1 is represented as the byte array 01 00 00 00 in little endian. The value of 1 is represented as the byte array 00 00 00 01 in big endian.
+
+A tidbit about little endian is that integers of larger size can be represented in memory with the same layout as integers of smaller size, as long as the value is small enough to fit both sizes. For example, if you have a byte array in memory that is 01 00 00 00:
+
+* the first byte 01 could represent a 8-bit integer value of 1
+* the first two bytes 01 00 could represent a 16-bit integer value of 1
+* and all four bytes could represent 32-bit integer value of 1
+
+Therefore one can search for a 8-bit integer as long as the value fits inside a 8-bit range, and could retrieve results even if the data type of the desired variable is actually of bigger size.
+
+Fortunately intel Macs prefer little endian, which is what will be most commonly seen.
