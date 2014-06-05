@@ -1,10 +1,9 @@
-##Scripting - Work in Progress
-Scripting will be introduced in version 1.7. Right now, it's a work-in-progress that you can test out using the latest alpha version.
-
-##Purpose
+##Scripting
 Scripts allow you to create and run code in order to make modifications (e.g, scanning for memory, modifying values, watching for when data is accessed..)
 
-Bit Slicer uses Python for writing scripts. Before proceeding further, it may be a good idea to read up on the language a bit, otherwise feel free trying to barge in. You will also want a programming editor such as Xcode, TextMate 2.0, TextWrangler, or Sublime Text. Avoid non-programming editors like TextEdit.
+Bit Slicer uses Python for writing scripts. Before proceeding further, it may be a good idea to read up on the language a bit, otherwise feel free trying to barge in. 
+
+Using a programming editor such as Xcode, TextMate 2.0, TextWrangler, or Sublime Text is also necessary. Avoid non-programming editors like TextEdit.
 
 ##Your First Script
 1. Create a new document in Bit Slicer. Choose an appropriate target application.
@@ -16,7 +15,7 @@ Bit Slicer uses Python for writing scripts. Before proceeding further, it may be
 Here is the code for reference:
 ```python
 #Edit Me!
-import bitslicer
+from bitslicer import VirtualMemoryError, DebuggerError
 
 class Script(object):
     def __init__(self):
@@ -41,7 +40,7 @@ If you're unfamiliar with Python and its concept of classes, *self* is basically
 Here is another more interesting example (this isn't specific to any particular game by the way, and the memory addresses used below are made up):
 ```python
 #Increase Speed!
-import bitslicer
+from bitslicer import VirtualMemoryError, DebuggerError
 
 #memory address to 32-bit speed integer
 SPEED_ADDRESS = 0x1A168

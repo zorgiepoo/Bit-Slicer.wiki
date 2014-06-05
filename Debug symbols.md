@@ -4,7 +4,7 @@
 
 Finds the first symbol matching *symbolName* and returns a corresponding memory address to it. If *symbolOwner* is provided, the search will be restricted to it. *symbolOwner* is an executable name like in the *vm.base* function.
 
-Raises *bitslicer.DebuggerError* if the *symbolName* could not be found.
+if the *symbolName* could not be found, *None* is returned.
 
 ##Retrieving Symbols
 

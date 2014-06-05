@@ -4,7 +4,7 @@
 
 Returns a buffer of bytes from *sourceAddress* that will be overridden if you plan to later call *debug.injectCode* with both *sourceAddress* and *destinationAddress*. *sourceAddress* should be a memory address pointing to the instruction you'd like to create a hook to inject into, and *destinationAddress* should be pointing to where the you want the new code to be inserted.
 
-Raises *bitslicer.DebuggerError* if the call fails. Currently far jumps in 64-bit processes between the *sourceAddress* and *destinationAddress* are not handled yet.
+Raises *bitslicer.DebuggerError* if the call fails.
 
 ---
 
@@ -24,10 +24,10 @@ ADDRESS_TO_HOOK_INTO = 0x41E3 #pointing to some instruction in memory
 
 class Script(object):
     def __init__(self):
-        self.originalBytes = debug.bytesBeforeInjection(ADDRESS_TO_HOOK_INTO)
-        self.newMemory = vm.allocate()
-        debug.injectCode(ADDRESS_TO_HOOK_INTO, self.newMemory, self.originalBytes + debug.assemble('nop'))
+        self.destinationAddress = vm.allocate()
+        self.originalBytes = debug.bytesBeforeInjection(ADDRESS_TO_HOOK_INTO, self.destinationAddress)
+        debug.injectCode(ADDRESS_TO_HOOK_INTO, self.destinationAddress, self.originalBytes + debug.assemble('nop'))
     def finish(self):
         debug.writeBytes(ADDRESS_TO_HOOK_INTO, self.originalBytes)
-        vm.deallocate(self.newMemory)
+        vm.deallocate(self.destinationAddress)
 ```
