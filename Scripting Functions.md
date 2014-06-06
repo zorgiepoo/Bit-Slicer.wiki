@@ -5,8 +5,6 @@ Additionally, your script's *finish* method is not guaranteed to be called on er
 
 See below for a list of functions provided so far.
 
-**Warning: As this is in alpha stage, the API and functions may change.**
-
 ###Virtual Memory Functions
 
 - [[Reading|VM read]]
