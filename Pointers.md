@@ -12,7 +12,7 @@ I wrote a small test program, [FindPointerTest](http://dl.dropbox.com/u/10108199
 3. Search for a pointer to the variable by going to *Variable -> Search Pointer to Variable*. A pointer variable should be added to the table whose value points to the counter variable's address.
 4. In the test program, hit the 'Change pointer' button. Notice that the pointer variable's value changes, however, the original counter variable you've found is no longer valid (try hitting increase counter button to see for yourself)
 5. We can fix this by modifying the counter's variable's address in dynamic way. Copy the address from the pointer variable by going to *Edit -> Copy Address*, then edit the address for the counter variable we're going to fix, and paste in the address and enclose it with square brackets. It should look something similar to [0x112F28B80]. This will tell Bit Slicer to read the pointer at the address enclosed by []'s for the variable's address.
-6. If all goes well the value should be the counter value. When hitting increase counter, the counter variable still remains valid.
+6. If all goes well the value should be the counter value. When hitting 'Change pointer', the counter variable still remains valid.
 
 ##Conclusion
 This is a basic example. Often, there might be data that doesn't have pointers pointing to it directly, but by some kind of offset. For example, if 0x112F29C90 is a pointer to a player's x location, and I had to get the player's x location by modifying a variable's address with [0x112F29C90] in Bit Slicer, there might be no pointer to the player's y location. Instead I might have to do [0x112F29C90] + 0x4 if the player's location variables are 32-bit long.
