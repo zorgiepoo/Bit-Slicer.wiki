@@ -3,7 +3,7 @@
 * vm.scanByteString(*byteString*)
 * vm.scanBytes(*bytesBuffer*)
 
-Performs a virtual memory byte-array scan and returns a list of memory addresses where the byte-array has a match. Currently, these functions will only return up to the first 100,000 addresses that match. This may or may not later change.
+Performs a virtual memory byte-array scan and returns a list of memory addresses where the byte-array has a match. These functions will only return up to the first 100,000 addresses that match.
 
 The difference between *vm.scanByteString* and *vm.scanBytes* is that the first takes in a byte string (eg: "01 0F 8A") which allows for wildcards (* or ?). The latter takes in a buffer.
 
