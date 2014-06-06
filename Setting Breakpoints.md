@@ -22,7 +22,7 @@ Sometimes you may only want to break at a breakpoint if some condition is met, e
 
 Here are examples of valid expressions:
 
-* eax > 4 and eax < 10
+* 4 < eax < 10
 * rbp == 0x140508F
 * vm.readInt8(eax + esi + 0x432) == 1
 
