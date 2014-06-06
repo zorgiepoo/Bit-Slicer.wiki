@@ -21,7 +21,7 @@ Say I open up my video game, and in the menu selection, it has an option for how
 
 In the game, I make the option set to players starting with 5 lives.
 
-Command+tabbing out of my game to Bit Slicer, I first set the Target to be my game. I then type 5 in the Value field, choose 32-bit Integer under Data type, and choose '= Value' for the function. I want to find all variables that are 32-bit integers whose values are equal to 5. I then begin my search.
+Command+tabbing out of my game to Bit Slicer, I first set the Target to be my game. I then type 5 in the Value field, choose 32-bit Integer under Data type, and choose 'equals' for the operator. I want to find all variables that are 32-bit integers whose values are equal to 5. I then begin my search.
 
 ![First Search](https://dl.dropboxusercontent.com/u/10108199/bitslicer_ss_new.png)
 
