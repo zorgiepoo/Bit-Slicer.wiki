@@ -1,4 +1,4 @@
-##Document Windows
+##Documents
 Search windows in Bit Slicer are documents. Any changes to a document are recorded such as: searching, removing variables from the table, changing the selected data type, etc.
 
 One can save documents (*command+s*) and create new documents (*command+n*) just like any other document based application. Saving is especially useful for sending cheats to friends.
@@ -19,3 +19,39 @@ The active checkbox next to a variable can have different meanings based on cont
 * Otherwise Active indicates the variable will be checked in the next narrowing search as long as it is not frozen and its data type matches with the selected data type to search. If no such variables are active, then an initial search will be performed instead.
 
 When opening a document, scripts and frozen variables will never be active, meaining it's not possible for an automatic modification to occur without the user's permission.
+
+##Description Annotations
+When searching for values, Bit Slicer tries to grab as much information from a variable as possible, and annotates the information in the variable's description column.
+
+Let's start with one example:
+
+	gCharacterLives, SkyCheckers __DATA (static), rw-
+
+The different pieces of information are separated by commas. Let's look at them individually:
+
+	gCharacterLives
+
+This is the extracted debug symbol at the variable's memory address. Debug symbols are not always available and sometimes stripped out almost entirely, but when they are available, they can be very helpful. In this case, gCharacterLives is a variable for the number of lives every character start out with.
+
+	SkyCheckers __DATA (static)
+
+This indicates a [Mach-O](https://developer.apple.com/library/mac/documentation/DeveloperTools/Conceptual/MachORuntime/Reference/reference.html) segment in memory where the memory address is located at. The memory address of the variable is located in SkyCheckers \_\_DATA segment.
+
+Here are two common segments one may encounter:
+
+* \_\_TEXT which contains executable code and data meant to be read-only or constant
+* \_\_DATA which contains writable data
+
+SkyCheckers is the executable image described in this example. A target will have multiple executable images each having its own segments, so this is important to note.
+
+This variable is also static. This means that this variable's relative memory location from SkyCheckers executable image will be the same after the program is terminated and re-launched again.
+
+	rw-
+	
+This is gauranteed to be annotated in every variable's description from a search. This is the variable's memory protection attributes: 'r' for read, 'w' for write, and 'x' for execute.
+
+Let's look at one more example:
+
+	Malloc Tiny, rw-
+
+This variable is not located in a static segment. Instead, the variable was annotated by a tag called Malloc Tiny. Malloc indicates the memory is dynamically allocated and may not stay at the same location upon re-launch. Stack is another common example indicating the memory resides on the stack for temporary usage, and there are several other types of tags as well.
