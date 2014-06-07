@@ -1,8 +1,12 @@
-On OS X, memory is separated in regions. Each region is separated in pages. Applications on OS X typically use a page size of 4096 bytes.
+Memory is separated by pages. Programs typically use a page size of 4096 bytes (but don't rely on this).
 
 Each page has a memory protection, which are three independent attributes that are either enabled or disabled: read, write, and execute.
 
-Although not often necessary, Bit Slicer allows one to manually view and alter a page's memory protection.
+If a page is not readable, that means one can't read from it. If it is not writable, one can't write data into it. Lastly, if a page isn't executable, the program can't execute code from it.
+
+The way around this, if one wants to write data into a non-writable page for example, is to change the memory protection on the page. This can be done manually  or through scripting.
+
+To do this manually:
 
 1. Have a search window, the Memory Viewer, or Debugger window open
 2. Optionally select what contents in the window whose protection to change
