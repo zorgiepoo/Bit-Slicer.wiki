@@ -4,7 +4,7 @@ Each page has a memory protection, which are three independent attributes that a
 
 If a page is not readable, that means one can't read from it. If it is not writable, one can't write data into it. Lastly, if a page isn't executable, the program can't execute code from it.
 
-The way around this, if one wants to write data into a non-writable page for example, is to change the memory protection on the page. This can be done manually  or through scripting.
+The way around this, if one wants to write data into a non-writable page for example, is to change the memory protection on the page. This can be done manually  or through [scripting](VM-protection).
 
 To do this manually:
 

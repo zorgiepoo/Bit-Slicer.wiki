@@ -9,4 +9,4 @@ For example:
 
 Searching this way is useful when one can predict how a value changes, but does not know the exact value.
 
-Because one may want to store all values frequently, it is made available in the *Variable* menu as a shortcut. Shortcuts also exist for going to the next/previous operator in the *View* menu.
+Because one may want to store all values frequently, it is made available in the *Variable* menu as a shortcut. Shortcuts also exist for going to the Next/Previous Operator in the *View* menu.
