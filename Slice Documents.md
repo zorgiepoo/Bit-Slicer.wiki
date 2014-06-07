@@ -48,7 +48,7 @@ This variable is also static. This means that this variable's relative memory lo
 
 	rw-
 	
-This is gauranteed to be annotated in every variable's description from a search. This is the variable's memory protection attributes: 'r' for read, 'w' for write, and 'x' for execute.
+This is gauranteed to be annotated in every variable's description from a search. This is the variable's [memory protection](Memory-Protection) attributes: 'r' for read, 'w' for write, and 'x' for execute. '-' indicates an absense of read, write, or execute.
 
 Let's look at one more example:
 
