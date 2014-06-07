@@ -22,8 +22,8 @@ When multiplier and additive values are left out, they are implicitly 1 and 0 re
 	
 Here are some examples:
 
-* \<Stored Value\>
-* \<Stored Value\> + 1
-* 2 * \<Stored Value\> + 1
-* \<Stored Value\> / 2 - 1
-* (\<Stored Value\> + 2) * (8 + 0x100)
+* *\<Stored Value\>*
+* *\<Stored Value\>* + 1
+* 2 * *\<Stored Value\>* + 1
+* *\<Stored Value\>* / 2 - 1
+* (*\<Stored Value\>* + 2) * (8 + 0x100)
