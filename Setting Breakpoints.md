@@ -24,6 +24,6 @@ Here are examples of valid expressions:
 
 * 4 < eax < 10
 * rbp == 0x140508F
-* vm.readInt8(eax + esi + 0x432) == 1
+* vm.readInt8(eax + esi + 0x432) in [1, 4]
 
 These expressions are evaluated with Python, and you have access to the methods belonging to the *vm object* as documented in the [[Scripting Functions]] reference. You also have access to the registers that would be displayed in the debugger when a breakpoint hits.
