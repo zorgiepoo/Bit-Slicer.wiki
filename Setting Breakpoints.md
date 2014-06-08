@@ -18,7 +18,7 @@ Buttons for these actions are located on the Debugger's toolbar. They also have 
 
 ##Conditional Breakpoints
 
-Sometimes you may only want to break at a breakpoint if some condition is met, especially for an instruction that may be executed frequently for various different reasons.
+Sometimes breaking on a breakpoint only when some condition is met is desirable, especially for an instruction that may be executed frequently for various different reasons.
 
 Here are examples of valid expressions:
 
@@ -26,4 +26,4 @@ Here are examples of valid expressions:
 * rbp == 0x140508F
 * vm.readInt8(eax + esi + 0x432) in [1, 4]
 
-These expressions are evaluated with Python, and you have access to the methods belonging to the *vm object* as documented in the [[Scripting Functions]] reference. You also have access to the registers that would be displayed in the debugger when a breakpoint hits.
+These expressions are evaluated with Python, and the methods belonging to the *vm object* are accessible as documented in the [[Scripting Functions]] reference. Registers that are displayed in the debugger when a breakpoint hits are also accessible.
