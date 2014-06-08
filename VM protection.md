@@ -17,8 +17,8 @@ Example:
 
 ```python
 import vmprot
-address = 0x8000400
-vm.protect(address, 0x10, vmprot.READ | vmprot.WRITE)
+address, size = 0x8000400, 0x10
+vm.protect(address, size, vmprot.READ | vmprot.WRITE)
 debug.log((vm.protectionAt(address) & vmprot.WRITE) != 0) #should log True
 ```
 
