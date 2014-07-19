@@ -28,7 +28,7 @@ For integers, there are two modes available. Signed integers can represent negat
 
 [Pointers](Pointers) are memory addresses. Often times in programs, there are pointer variables which are simply variables whose value is a memory address to another variable in the program.
 
-Variable's can be edited in an advanced manner by going to Tools -> Edit Variable Address. An expression such as [0x1BE28] will be substituted with the pointer value read from 0x1BE28. This is also flexible allowing nesting and mathematical expressions such as [[0x1BE28] + 0x8] - 0x4].
+Variable's can be edited in an advanced manner by going to *Variable -> Edit Variable Address*. An expression such as [0x1BE28] will be substituted with the pointer value read from 0x1BE28. This is also flexible allowing nesting and mathematical expressions such as [[0x1BE28] + 0x8] - 0x4].
 
 When searching for pointers, use the pointer data type.
 
@@ -36,7 +36,7 @@ When searching for pointers, use the pointer data type.
 
 Byte Arrays have a slightly different behavior than the other data types. Each byte in a byte array is represented in hexadecimal form, eg: 00 01 AF is a byte array whose size is 3 bytes.
 
-If one edits a byte array's value, and adds a space (eg: "00 01 AF "), this will increase the size of the variable by one byte. If one removes the last byte along with the space before it, this will decrease the size by one byte. One can also change the byte array's size by going to Tools -> Edit Variable Size.
+If one edits a byte array's value, and adds a space (eg: "00 01 AF "), this will increase the size of the variable by one byte. If one removes the last byte along with the space before it, this will decrease the size by one byte. One can also change the byte array's size by going to *Variable -> Edit Variable Size*.
 
 Lastly, byte array searches support wildcard characters (? or \*) that could represent anything as a value. For example, one can make a search for 1A ?B CD ?? that could match 1A 0B CD 00, 1A 0B CD 10, 1A 4B CD 3F, etc.
 
