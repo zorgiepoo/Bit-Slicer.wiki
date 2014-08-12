@@ -55,3 +55,11 @@ Let's look at one more example:
 	Malloc Tiny, rw-
 
 This variable is not located in a static segment. Instead, the variable was annotated by a tag called Malloc Tiny. Malloc indicates the memory is dynamically allocated and may not stay at the same location upon re-launch. Stack is another common example indicating the memory resides on the stack for temporary usage, and there are several other types of tags as well.
+
+##Advanced Options
+
+These are options that are hidden enough that people miss seeing:
+
+* **Between Search** - Use "is greater than" or "is less than" operators and enter a second bounded value in the Below or Above field under the Search field.
+* **Round Error (or Epsilon)** - Use "equals" or "is not" operators on a float or double search and enter a threshold that can be above or below the desired value under the Search field.
+* **Ignoring Data Alignment** or specifying **memory address markers** - See the gear button on bottom left of the window.
