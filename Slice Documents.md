@@ -8,7 +8,7 @@ As a document based application, Bit Slicer brings goodies such as autosaving an
 ##Frozen Variables
 Freeze variables (*Variable -> Freeze Variables*) to prevent variable's values from changing. This works by writing a value to a value every small interval.
 
-These changes will persist when sending opening a saved document, but the user will have to check the 'active' checkbox on the variable for the freezing to occur.
+These changes will persist when opening a saved document, but the user will have to check the 'active' checkbox on the variable for the freezing to occur.
 
 ##Active Variables
 
