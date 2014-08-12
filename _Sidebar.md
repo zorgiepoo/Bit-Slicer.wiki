@@ -6,7 +6,7 @@
 - [[Data Types]]
 - [[Storing All Values]]
 - [[Pointers]]
-- [[Slice Documents]]
+- [[Search Windows]]
 - [[Pausing Targets]]
 - [[Flash Games]]
 
