@@ -18,7 +18,7 @@ The active checkbox next to a variable can have different meanings based on cont
 * If a variable is a script, Active indicates that the script is running.
 * Otherwise Active indicates the variable will be checked in the next narrowing search as long as it is not frozen and its data type matches with the selected data type to search. If no such variables are active, then an initial search will be performed instead.
 
-When opening a document, scripts and frozen variables will never be active, meaining it's not possible for an automatic modification to occur without the user's permission.
+When opening a document, scripts and frozen variables will never be active, meaning it's not possible for an automatic modification to occur without the user's permission.
 
 ##Description Annotations
 When searching for values, Bit Slicer tries to grab as much information from a variable as possible, and annotates the information in the variable's description column.
