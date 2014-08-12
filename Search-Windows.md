@@ -62,4 +62,4 @@ These options that are hidden enough that people may miss seeing them.
 
 * **Between Search** - Use "is greater than" or "is less than" operators and enter a second bounded value in the Below or Above field under the Search field.
 * **Round Error (or Epsilon)** - Use "equals" or "is not" operators on a float or double search and enter a threshold that can be above or below the desired value under the Search field.
-* **Ignoring Data Alignment** or specifying **memory address markers** - See the gear button on bottom left of the window.
+* **Ignoring Data Alignment** or specifying **Memory Address Markers** - See the gear button on bottom left of the window.
