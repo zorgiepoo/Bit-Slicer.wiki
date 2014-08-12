@@ -31,7 +31,7 @@ The different pieces of information are separated by commas. Let's look at them 
 
 	gCharacterLives
 
-This is the extracted debug symbol at the variable's memory address. Debug symbols are not always available and sometimes stripped out almost entirely, but when they are available, they can be very helpful. In this case, gCharacterLives is a variable for the number of lives every character start out with.
+This is the extracted debug symbol at the variable's memory address. Debug symbols are not always available and sometimes stripped out almost entirely, but when they are available, they can be very helpful. In this case, gCharacterLives is a variable for the number of lives every character starts out with.
 
 	SkyCheckers __DATA (static)
 
