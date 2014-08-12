@@ -58,7 +58,7 @@ This variable is not located in a static segment. Instead, the variable was anno
 
 ##Advanced Options
 
-These are options that are hidden enough that people may miss seeing.
+These options that are hidden enough that people may miss seeing them.
 
 * **Between Search** - Use "is greater than" or "is less than" operators and enter a second bounded value in the Below or Above field under the Search field.
 * **Round Error (or Epsilon)** - Use "equals" or "is not" operators on a float or double search and enter a threshold that can be above or below the desired value under the Search field.
