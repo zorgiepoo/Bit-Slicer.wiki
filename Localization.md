@@ -138,3 +138,9 @@ Pet cats
 ```
 Pet cat
 ```
+
+##Support
+
+If any difficulties arise, please feel free to [contact me](http://zorg.tejat.net), or create a [public issue](https://github.com/zorgiepoo/Bit-Slicer/issues) where we can have a discussion. Chances are I may have to alter the sizes of controls in Bit Slicer to have some text show up correctly.
+
+When all is done and you want your localizations to show up in the next release, send me a copy of the files so that I can review them. If you are tech savvy, feel free to create a pull request of the changes on GitHub.
