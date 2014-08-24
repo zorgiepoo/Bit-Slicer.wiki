@@ -1,4 +1,4 @@
-#Localization
+##Introduction
 
 Bit Slicer can be localized, or translated, into different languages. This document explains how one may want to translate Bit Slicer into a language different than English.
 
