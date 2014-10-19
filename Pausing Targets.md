@@ -1,1 +1,3 @@
-One can pause the running target, and unpause the target at a later time. This option can be found in the Tools menu (*File -> Pause Target*). Alternatively, one can configure a global hotkey in the Preferences, and conveniently invoke the hotkey in-game.
+One can pause the running target, and unpause the target at a later time. This option can be found at *File -> Pause Target*. Alternatively, one can configure a global hotkey in the Preferences, and conveniently invoke the hotkey in-game.
+
+New to 1.7.4, Bit Slicer can automatically pause the current target when the target is in the background and resume the target when it becomes the frontmost application. This can be found at *File -> Pause Target When in Background*.
