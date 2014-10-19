@@ -15,7 +15,7 @@ Variables have some notable properties:
 ##Search and Narrowing Example
 
 ###Objective
-Say I open up my video game, and in the menu selection, it has an option for how many lives each player starts with when a match begins. It only allows me to select between 1 to 10 for this option. This is no good! I want players to start with 20 lives.
+Say I open up [my video game](http://zorg.tejat.net/programs/#skycheckers), and in the menu selection, it has an option for how many lives each player starts with when a match begins. It only allows me to select between 1 to 10 for this option. This is no good! I want players to start with 20 lives.
 
 ###First Search
 
