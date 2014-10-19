@@ -3,7 +3,7 @@ A user can store a snapshot of a program's memory at any given time, and can mak
 
 ##Example Procedure
 
-1. My player's health bar is at full health. I take a snapshot by storing all values - this can be done by hitting the Store Values button next to the search field. Initially the button looks like an empty bucket waiting to be filled once it's clicked. Then a 'Stored Value' token shows up in the search field.
+1. My player's health bar is at full health. I take a snapshot by storing all values - this can be done by hitting the Store Values button next to the search field. Initially the button looks like an empty bucket waiting to be filled with value. Once it's clicked, a variable $StoredValue shows up in the search field.
 2. I decrease my health by injuring myself. I search for all values that are **less than** the stored values (where I was at full health)
 3. I heal myself to full health with a health pack. I search for all values that are **equal** to the stored values (where I was at full health)
 4. Rinse and Repeat.
@@ -16,14 +16,14 @@ Because one may want to store all values frequently, it is made available in the
 
 When performing a search that compares against stored values, the type of expressions that are supported are linear expressions:
 
-	multiplier * <Stored Value> + additive
+	multiplier * $StoredValue + additive
 	
-When multiplier and additive values are left out, they are implicitly 1 and 0 respectively. Bit Slicer will even try to transform complex expressions into this form.
+Note that the StoredValue variable name can be named as anything, as long as it follows after a $. When the multiplier and additive values are left out, they are implicitly 1 and 0 respectively. Bit Slicer will even try to transform complex expressions into this form.
 	
 Here are some examples:
 
-* *\<Stored Value\>*
-* *\<Stored Value\>* + 1
-* 2 * *\<Stored Value\>* + 1
-* *\<Stored Value\>* / 2 - 1
-* (*\<Stored Value\>* + 2) * (8 + 0x100)
+* *$StoredValue*
+* *$StoredValue* + 1
+* 2 * *$StoredValue* + 1
+* *$StoredValue* / 2 - 1
+* (*$StoredValue* + 2) * (8 + 0x100)
