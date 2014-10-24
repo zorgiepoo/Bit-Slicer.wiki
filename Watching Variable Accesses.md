@@ -8,3 +8,5 @@ For example:
 4. An instruction popped up in the table that (in this case) subtracts my character's lives.
 
 Once the instruction(s) that access a variable's value are found, it is up to you to decide what to do from there. In this instance I could NOP (no operation) the instructions (*Variable -> NOP Variable*), I could show them in the debugger, modify them in another way, or do something else.
+
+The added instruction's description will also contain the register values before the instruction was executed for the first time. This can be useful for identifying which values were used when the instruction was encountered.
