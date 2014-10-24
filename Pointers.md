@@ -2,7 +2,7 @@
 A pointer is a memory address. A pointer variable is a variable whose value is a pointer; this memory address is pointing to some data in memory.
 
 ##For Instance
-Say a player has found his player's health variable. After he dies, he notices that his health variable is no longer valid. There might be a pointer variable though that always holds the correct address of the player's health.
+Say a player found their health variable in a game. After the player dies, they notice that their health variable is no longer valid. There might be a pointer variable though that always holds the correct address of the player's health.
 
 ##Testing it out
 I wrote a small test program, [FindPointerTest](http://dl.dropbox.com/u/10108199/FindPointerTest.zip), to help understand the concept. Download the program and run it.
@@ -16,3 +16,5 @@ I wrote a small test program, [FindPointerTest](http://dl.dropbox.com/u/10108199
 
 ##Conclusion
 This is a basic example. Often, there might be data that doesn't have pointers pointing to it directly, but by some kind of offset. For example, if 0x112F29C90 is a pointer to a player's x location, and I had to get the player's x location by modifying a variable's address with [0x112F29C90] in Bit Slicer, there might be no pointer to the player's y location. Instead I might have to do [0x112F29C90] + 0x4 if the player's location variables are 32-bit long.
+
+Inspecting the register values of the instructions [that access some data](Watching Variable Accesses) is also a good way of finding pointers used to access a variable along with their offsets.
