@@ -6,7 +6,7 @@ One can save documents (*command+s*) and create new documents (*command+n*) just
 As a document based application, Bit Slicer brings goodies such as autosaving and versioning, being able to revert at any point in time.
 
 ##Frozen Variables
-Freeze variables (*Variable -> Freeze Variables*) to prevent variable's values from changing. This works by writing a value to a value every small interval.
+Freeze variables (*Variable -> Freeze Variables*) to prevent their values from changing. This works by writing a value to a variable every small interval.
 
 These changes will persist when opening a saved document, but the user will have to check the 'active' checkbox on the variable for the freezing to occur.
 
@@ -48,7 +48,7 @@ This variable is also static. This means that this variable's relative memory lo
 
 	rw-
 	
-This is gauranteed to be annotated in every variable's description from a search. This is the variable's [memory protection](Memory-Protection) attributes: 'r' for read, 'w' for write, and 'x' for execute. '-' indicates an absense of read, write, or execute.
+This is guaranteed to be annotated in every variable's description from a search. This is the variable's [memory protection](Memory-Protection) attributes: 'r' for read, 'w' for write, and 'x' for execute. '-' indicates an absense of read, write, or execute.
 
 Let's look at one more example:
 
@@ -58,7 +58,7 @@ This variable is not located in a static segment. Instead, the variable was anno
 
 ##Advanced Options
 
-These options that are hidden enough that people may miss seeing them.
+These options are hidden enough that people may miss seeing them.
 
 * **Between Search** - Use "is greater than" or "is less than" operators and enter a second bounded value in the Below or Above field under the Search field.
 * **Round Error (or Epsilon)** - Use "equals" or "is not" operators on a float or double search and enter a threshold that can be above or below the desired value under the Search field.
