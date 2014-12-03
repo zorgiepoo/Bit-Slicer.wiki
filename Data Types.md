@@ -28,7 +28,7 @@ For integers, there are two modes available. Signed integers can represent negat
 
 [Pointers](Pointers) are memory addresses. Often times in programs, there are pointer variables which are simply variables whose value is a memory address to another variable in the program.
 
-Variable's can be edited in an advanced manner by going to *Variable -> Edit Variable Address*. An expression such as [0x1BE28] will be substituted with the pointer value read from 0x1BE28. This is also flexible allowing nesting and mathematical expressions such as [[0x1BE28] + 0x8] - 0x4].
+Variables can be edited in an advanced manner by going to *Variable -> Edit Variable Address*. An expression such as [0x1BE28] will be substituted with the pointer value read from 0x1BE28. This is also flexible allowing nesting and mathematical expressions such as [[0x1BE28] + 0x8] - 0x4].
 
 When searching for pointers, use the pointer data type.
 
@@ -51,6 +51,6 @@ A tidbit about little endian is that integers of larger size can be represented 
 * the first two bytes 01 00 could represent a 16-bit integer value of 1
 * and all four bytes could represent 32-bit integer value of 1
 
-Therefore one can search for a 8-bit integer as long as the value fits inside a 8-bit range, and could retrieve results even if the data type of the desired variable is actually of bigger size. Note the converse is not true for little endian: one can't search for a 32-bit integer and expect to find the value if it's really represented as a 8-bit integer in memory.
+Therefore one can search for a 8-bit integer as long as the value fits inside a 8-bit range, and could retrieve results even if the data type of the desired variable is actually of bigger size. Note the converse is not true for little endian: one can't search for a 32-bit integer and expect to find the value if it's really represented as an 8-bit integer in memory.
 
-Fortunately intel processors, which is what Macs are based on nowadays, prefer little endian, which is what will be most commonly seen.
+Fortunately, Intel processors, which is what Macs are based on nowadays, prefer little endian, which is what will be most commonly seen.
