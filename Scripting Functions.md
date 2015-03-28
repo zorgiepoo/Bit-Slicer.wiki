@@ -19,6 +19,7 @@ See below for a list of functions provided so far.
 
 - [[Logging|Debug log]]
 - [[Notifying|Debug notify]]
+- [[Prompts & Activation|Debug prompt]]
 - [[Fetching Symbols|Debug symbols]]
 - [[Assembler/Disassembler|Debug disassembling and assembling]]
 - [[Reading/Writing|Debug read and write]]
