@@ -163,6 +163,8 @@ float foo = 32.0f;
 if (foo > 0) ...
 id <NSObject, OtherProtocol> someObject;
 NSString *sometString = @"argh!";
+return foo;
+return (foo > 0 ? bar : baz) // ()'s ok for long expressions
 ```
 
 When in doubt, look at the source code files to see how spacing may be done for a particular construct.
