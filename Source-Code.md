@@ -1,4 +1,3 @@
-#Source Code
 ##Building from Xcode
 Code signing is required to gain sufficient privilleges to using *task_for_pid()*, which allows Bit Slicer to access any user-level process.
 
