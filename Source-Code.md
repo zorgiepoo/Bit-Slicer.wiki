@@ -42,11 +42,15 @@ This gives a good picture of how the architecture works. Identifying what compon
 
 ##Contributing
 
-There are several ways the code can be improved:
+One of the coolest aspects about open source software is that anyone can contribute code to them. My first open source contribution was for a similiar kind of modding utility that had been abandoned. I started out knowing nothing about the program or its code, but spent enough time to learn how parts of it work, and eventually was able to provide patches that the developer accepted.
+
+Knowing that I may not be able to work on this project forever, I hope that others, including those who don't have a good grasp on using the application now, can feel comfortable trying to dive in the code. As always, feel free to contact me for any sort of help.
+
+Moving on, the categories that I think the code can improve is:
 
 * **Documentation** - Currently almost none exists
-* **Refactoring** - Always some code that sucks
-* **Unit Tests** - Automated testing for functionality is  good
+* **Refactoring** - Always some code that needs to be designed better
+* **Unit Tests** - Automated testing for functionality is good
 * **Bug Fixes** - Users like these
 * **Feature Additions** - Users like these a lot
 
