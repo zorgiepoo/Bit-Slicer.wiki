@@ -55,7 +55,9 @@ Moving on, the categories that I think the code can improve is:
 * **Bug Fixes** - Users like these
 * **Feature Additions** - Users like these a lot
 
-When thinking about writing or altering something with a significant amount of changes, contacting and discussing them with me first is probably a good idea.
+The [Issues](https://github.com/zorgiepoo/Bit-Slicer/issues) page includes a list of some tasks that may be worth considering.
+
+When thinking about writing or altering something with a significant amount of changes, contacting and discussing them with me first is probably a good idea. In fact, creating an issue first stating you want to work on a task is recommended.
 
 Patches can be created and submitted via a pull request. For those unfamiliar with how GitHub pull requests work, any kind of patch/adjustment should be done on a separate branch.
 
