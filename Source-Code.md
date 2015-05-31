@@ -155,6 +155,7 @@ doSomething(foo, bar, baz);
 float foo = 32.0f;
 if (foo > 0) ...
 id <NSObject, OtherProtocol> someObject;
+NSString *sometString = @"argh!";
 ```
 
 When in doubt, look at the source code files to see how spacing may be done for a particular construct.
