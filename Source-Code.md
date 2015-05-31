@@ -207,7 +207,7 @@ Practical considerations:
 
 * In the case of bitwise operations, using implicit testing is dangerous and wrong due to the value being cut off.
 
-* In the case of pointers and integers, this can also cause a real issue: say I have a *NSNumber* and want to change it to a *uint32_t*. An Objective-C compiler can raise a warning whenever the value is being explicitly tested against nil. If we used implicit testing, we would be removing some safety type checking.
+* In the case of pointers and integers, this can also cause a real issue: say I have a *NSNumber* and want to change it to a *uint32_t*. An Objective-C compiler can raise a warning whenever the value is being explicitly tested against nil. If we used implicit testing, we would be removing some type safety checking.
 
 * In the case of functions like *strncmp* which return a result code rather than a success/failure, using implicit testing is just odd and confusing.
 
