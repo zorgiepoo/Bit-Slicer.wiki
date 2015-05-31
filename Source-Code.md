@@ -12,6 +12,8 @@ Building is only supported on the latest official OS X version and latest stable
 
 ##Hacking on the Code
 
+First, before we go further, a prerequisite to understanding the code is having some experience with using Objective-C and Cocoa.
+
 The application's life starts out in **ZGAppController.m** which initializes all of the components in no particular order:
 
 * **ZGAppUpdaterController** - handles updating the app to the next available version
@@ -38,7 +40,7 @@ If we wanted to find where the scripting function *vm.pause()* is implemented in
 			
 This may have also been found if we just searched for "pause" using Xcode's search and filtered out all the irrelevant noise.
 
-This gives a good picture of how the architecture works. Identifying what component uses another can usually be traversed somewhat sensibly.
+Still, this gives a good picture of how the architecture works. Identifying what component uses another can usually be traversed somewhat sensibly.
 
 ##Contributing
 
@@ -200,13 +202,13 @@ In other words, implicit testing should only be used for what are conceptually b
 
 Practical considerations:
 
-In the case of bitwise operations, using implicit testing is dangerous and wrong due to the value being cut off.
+* In the case of bitwise operations, using implicit testing is dangerous and wrong due to the value being cut off.
 
-In the case of pointers and integers, this can also cause a real issue: say I have a *NSNumber \** and want to change it to a *uint32_t*. An Objective-C compiler can raise a warning whenever the value is being explicitly tested against nil. If we used implicit testing, we would be removing some safety type checking.
+* In the case of pointers and integers, this can also cause a real issue: say I have a *NSNumber* and want to change it to a *uint32_t*. An Objective-C compiler can raise a warning whenever the value is being explicitly tested against nil. If we used implicit testing, we would be removing some safety type checking.
 
-In the case of functions like *strncmp* which return a result code rather than a success/failure, using implicit testing is just odd and confusing.
+* In the case of functions like *strncmp* which return a result code rather than a success/failure, using implicit testing is just odd and confusing.
 
-In the case of booleans, comparing explicitly against *YES*/*NO* or *true*/*false* is redundant and reads less clearly.
+* In the case of booleans, comparing explicitly against *YES*/*NO* or *true*/*false* is redundant and reads less clearly.
 
 When comparing a variable with a constant expression, the variable should be on the left side. Eg: do *if (foo == 0)* but don't do *if (0 == foo)*. The compiler can warn on an accidental *if (foo = 0)*.
 
@@ -228,7 +230,7 @@ Instance variables are also zero-initialized in Objective-C. Initializing boolea
 
 ###Properties
 
-Prefer properties to be *nonatomic* whenever possible. Never explicitly leave out if a property is *nonatomic* or *atomic*. Code bases that do this make the intent of what the property *should* be very unclear. Due to an enforced compiler warning, this is fortunately difficult to leave out.
+Prefer properties to be *nonatomic* whenever possible. Never explicitly leave out if a property is *nonatomic* or *atomic*. Code that does this make the intent of what the property *should* be very unclear. Due to an enforced compiler warning, this is fortunately difficult to leave out.
 
 *retain* should never be used unless dealing with non-ARC code.
 
@@ -240,7 +242,7 @@ Prefer properties to be *nonatomic* whenever possible. Never explicitly leave ou
 
 Dot syntax is usually encouraged where it may improve readability and save typing. Two cases exist where it should *not* be used, however:
 
-1. When calling a method on *self* where the method's implementation exists in the same file. It's important to clarify that such a type of method may be expensive to call and more importantly that it does have a custom implementation right here. Of course, if instance variable access can work, then that should be used instead.
+1. When calling a method on *self* where the method's implementation exists in the same file. It's important to clarify that such a type of method may be expensive to call and more importantly that it does have a custom implementation *right here*. Of course, if instance variable access can work, then that should be used instead.
 2. On AppKit's singleton classes (eg: don't do *NSWorkspace.sharedWorkspace*)
 
 ###Variable Names
@@ -311,9 +313,9 @@ Singletons are only allowed for classes that can't be instantiated more than onc
 }
 ```
 
-Note that static local and global variables are zero initialized.
+This differs from traditional singleton patterns because it disallows retrieving the instance multiple times. Note that static local and global variables are zero initialized.
 
-Lastly, if an *AppKit* Singleton class doesn't have to be used as a singleton (eg: *NSFileManager*), then it probably shouldn't be used as one.
+Lastly, if an *AppKit* Singleton class (one that allows retrieving its instance multiple times) doesn't have to be used as a singleton (eg: *NSFileManager*), then it probably shouldn't be used as one.
 
 ###Communications Between Objects
 First, [this is a good article](https://objcsharp.wordpress.com/2013/08/28/why-nsnotificationcenter-is-bad/) describing the merits on the different ways of communicating between objects. The Delegation (with protocols) and Callback Pattern are the most preferrable approaches; all others should generally be avoided when possible, especially KVO and NSNotificationCenter which makes some or all data-flow implicit.
@@ -321,7 +323,9 @@ First, [this is a good article](https://objcsharp.wordpress.com/2013/08/28/why-n
 All of these are last resort methods though. They are used to reduce the amount of knowledge classes need to know about each other. If two classes can avoid having both know about each other, that may be the best direction to go.
 
 ###Warnings, Warnings, Errors on the Wall
-Compared to other projects, the compiler warning are set pretty high, starting with *\-Weverything* and disabling around 10 warnings. This may mean that code can be a little more difficult to write (eg: marking unused variables, using a weakly referenced variable multiple times), but this turns out to be very worth it. Often, when one thinks a warning needs to be disabled, it doesn't.
+Compared to other projects, the compiler warning are set pretty high, starting with *\-Weverything* and disabling around 10 warnings. This may mean that code can be a little more difficult to write (eg: marking unused variables, using a weakly referenced variable multiple times), but preventing as many mistakes as possible and writing correct code turns out to be very worth it.
+
+Often, when one is writing code and thinks a warning needs to be disabled, it doesn't; so don't be tempted to quickly give into ignoring the warning.
 
 Xcode may spit out harmless *DerivedData* warnings due to the using Obj-C modules. This is an Xcode/compiler bug. Ignore them.
 
