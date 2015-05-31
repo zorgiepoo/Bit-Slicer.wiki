@@ -79,8 +79,10 @@ Alignment past other text should be avoided at all cost.
 
 This is bad:
 
+```objc
 	NSString *foo; // yada yada yada
 	int32_t   bar; // moo moo moo
+```
 	
 This is good:
 
@@ -95,7 +97,7 @@ Also good:
 	// moo moo moo
 	int32_t bar;
 
-*Rationale*: If I wanted to change bar's type to *NSNumber \**, the bad example would require re-adjusting the spacing, which is the *suckers game*. Readability benefits that come from this type of alignment are overrated, and can often be written in another clear way.
+*Rationale*: If I wanted to change bar's type to *NSNumber*, the bad example would require re-adjusting the spacing, which is the *suckers game*. Readability benefits that come from this type of alignment are overrated, and can often be written in another clear way.
 
 Objective-C message calls are encouraged be on a single line whenever possible. Adjusting your editor so that line wrap is enabled is recommended because no maximum number of characters per line limit exists.
 
