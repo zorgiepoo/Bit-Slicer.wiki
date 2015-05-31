@@ -245,7 +245,7 @@ Prefer properties to be *nonatomic* whenever possible. Never explicitly leave ou
 
 Dot syntax is usually encouraged where it may improve readability and save typing. Two cases exist where it should *not* be used, however:
 
-1. When calling a method on *self* where the method's implementation exists in the same file. It's important to clarify that such a type of method may be expensive to call and more importantly that it does have a custom implementation *right here*. Of course, if instance variable access can work, then that should be used instead.
+1. When calling a method on *self* where the method's implementation (or its property declaration) exists in the same file. It's important to clarify that such a type of method may be expensive to call and more importantly that it does have a custom implementation *right here*. Of course, if instance variable access can work, then that should be used instead.
 2. On AppKit's singleton classes (eg: don't do *NSWorkspace.sharedWorkspace*)
 
 ###Variable Names
