@@ -275,7 +275,9 @@ Types like *int*, *unsigned int*, *long*, *short* should generally not ever be u
 
 /\* \*/ comments should be avoided whenever possible due to being unable to nest them. They are, however, suitable for source file information at the top of the file. // is preferred elsewhere. Learn to love *command /* shortcut. Don't try to align comments as discussed earlier. *#ifdef 0* comments most likely shouldn't be used.
 
-###Constants, Immutability
+###Constants & Immutability
+
+Variables should always be initialized when declaring them, or right after declaring them.
 
 If a method or function takes a pointer to a non-Objective-C object, it should be *const* whenever possible to signify that the dereferenced value is not suppose to change.
 
@@ -293,7 +295,9 @@ if (![doSomethingElseAndGetError:&error2]) ...
 	
 We could have re-used *error* instead of declaring *error2*, but this could make our code less clear. This matters greatly as code becomes more complex, and reasoning about when a variable is re-assigned through all potential pathways becomes difficult. This not only applies to errors but any other kinds of variable as well.
 
-The ternary operator is encouraged for enforcing one-time assignment as long as the expression is readable. *NSArrayAdditions.m* also has some code eliminating the need to write tedious iterative code to retrieve elements from an array, to achieve one-time assignment.
+Also with the error example above, don't touch the error object unless the method returned a failure result.
+
+The ternary operator is encouraged for enforcing one-time assignment as long as the expression is readable. *NSArrayAdditions.m* also has some methods eliminating the need to write tedious code to retrieve elements from an array, to also achieve one-time assignment.
 
 *enum*'s should be used whenever applicable. They should always be used with *NS_ENUM* or *NS_OPTIONS* in Objective-C. Use *NSInteger* if unsure about what type to assign an enum; this is often the type associated with UI tags.
 
