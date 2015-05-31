@@ -259,6 +259,10 @@ For *IBAction*'s, method names should start with a verb describing the action ra
 
 Note that for methods marked with *IBAction*, Xcode's Interface Builder may have a difficult time parsing the method if an attribute like *__unused* is provided. This is Xcode's fault (rdar://21168276); just temporarily leave the attribute out when hooking the action.
 
+###Types
+
+Types like *int*, *unsigned int*, *long*, *short* should generally not ever be used unless working with an API that uses them. Prefer *int32_t*, *uint32_t*, *uint8_t*, etc. *NSInteger* and *NSUInteger* are also fine to use when working with a Cocoa API and sometimes fine for a generic integer type. If the type should be unsigned, use an appropriate unsigned type.
+
 ###Comments
 
 /\* \*/ comments should be avoided whenever possible due to being unable to nest them. They are, however, suitable for source file information at the top of the file. // is preferred elsewhere. Learn to love *command /* shortcut. Don't try to align comments as discussed earlier. *#ifdef 0* comments most likely shouldn't be used.
