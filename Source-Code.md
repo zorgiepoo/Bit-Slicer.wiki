@@ -49,7 +49,7 @@ Knowing that I may not be able to work on this project forever, I hope that othe
 Moving on, the categories that I think the code can improve is:
 
 * **Documentation** - Currently almost none exists
-* **Refactoring** - Always some code that needs to be designed better
+* **Refactoring/Rewriting/Improving** - Always some code that needs to be designed better
 * **Unit Tests** - Automated testing for functionality is good
 * **Bug Fixes** - Users like these
 * **Feature Additions** - Users like these a lot
