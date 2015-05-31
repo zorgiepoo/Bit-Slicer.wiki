@@ -80,22 +80,26 @@ Alignment past other text should be avoided at all cost.
 This is bad:
 
 ```objc
-	NSString *foo; // yada yada yada
-	int32_t   bar; // moo moo moo
+NSString *foo; // yada yada yada
+int32_t   bar; // moo moo moo
 ```
 	
 This is good:
 
-	NSString *foo; // yada yada yada
-	int32_t bar; // moo moo moo
+```objc
+NSString *foo; // yada yada yada
+int32_t bar; // moo moo moo
+```
 
 Also good:
 
-	// yada yada yada
-	NSString *foo;
+```objc
+// yada yada yada
+NSString *foo;
 
-	// moo moo moo
-	int32_t bar;
+// moo moo moo
+int32_t bar;
+```
 
 *Rationale*: If I wanted to change bar's type to *NSNumber*, the bad example would require re-adjusting the spacing, which is the *suckers game*. Readability benefits that come from this type of alignment are overrated, and can often be written in another clear way.
 
@@ -103,14 +107,16 @@ Objective-C message calls are encouraged be on a single line whenever possible. 
 
 Separating message calls onto different lines can be done when it may increase readability. However, contrary to popular belief, message calls should *not* be aligned by passed-in arguments, but by its selector:
 
-	_debuggerController =
-	[[ZGDebuggerController alloc]
-	 initWithProcessTaskManager:_processTaskManager
-	 breakPointController:_breakPointController
-	 scriptingInterpreter:_scriptingInterpreter
-	 hotKeyCenter:_hotKeyCenter
-	 loggerWindowController:_loggerWindowController
-	 delegate:self];
+```objc
+_debuggerController =
+[[ZGDebuggerController alloc]
+ initWithProcessTaskManager:_processTaskManager
+ breakPointController:_breakPointController
+ scriptingInterpreter:_scriptingInterpreter
+ hotKeyCenter:_hotKeyCenter
+ loggerWindowController:_loggerWindowController
+ delegate:self];
+```
 
 Note that the message call should *not* be indented one level passed the variable assignment because Xcode doesn't do that automatically, and it's not needed anyway. If more levels of indentation are needed, then break up the expression instead of going down to deeper levels, or have some expressions be on the same line.
 
@@ -118,18 +124,22 @@ In this case, the lines after the receiver are aligned by a single space after i
 
 Functions should also *not* be written as:
 
-	int32_t doSomething(int32_t foo,
-	                    int32_t bar
-	                    int32_t baz)
+```objc
+int32_t doSomething(int32_t foo,
+	                int32_t bar
+	                int32_t baz)
+```
 
 In this example, a single line would have sufficed, but if separate lines helps readability, then:
 
-	int32_t doSomething
-	(
-		int32_t foo,
-		int32_t bar,
-		int32_t baz
-	)
+```objc
+int32_t doSomething
+(
+	int32_t foo,
+	int32_t bar,
+	int32_t baz
+)
+```
 	
 But avoid this when it's not very advantageous.
 
@@ -138,12 +148,14 @@ Arithmetic operations should never be written as x+y*z but as x + y * z or x + (
 
 To show how spacing is done elsewhere:
 
-	@property (nonatomic) int32_t foo;
-	for (uint32_t sheepIndex = 0; sheepIndex < numberOfSheeps; sheepIndex++)
-	doSomething(foo, bar, baz);
-	float foo = 32.0f;
-	if (foo > 0) ...
-	id <NSObject, OtherProtocol> someObject;
+```objc
+@property (nonatomic) int32_t foo;
+for (uint32_t sheepIndex = 0; sheepIndex < numberOfSheeps; sheepIndex++)
+doSomething(foo, bar, baz);
+float foo = 32.0f;
+if (foo > 0) ...
+id <NSObject, OtherProtocol> someObject;
+```
 
 When in doubt, look at the source code files to see how spacing may be done for a particular construct.
 
@@ -152,30 +164,32 @@ Open and close braces should be on separate lines. The exception to this is Obje
 
 ###Evaluation Testing
 
-	BOOL isHungry = ...
-	if (isHungry) // good
-	if (!isHungry) // good
-	if (isHungry == YES) // bad
-	if (isHungry == NO) // bad
+```objc
+BOOL isHungry = ...
+if (isHungry) // good
+if (!isHungry) // good
+if (isHungry == YES) // bad
+if (isHungry == NO) // bad
 
-	if (strncmp(string1, string2, length) == 0) // good
-	if (!strncmp(string1, string2, length)) // bad
+if (strncmp(string1, string2, length) == 0) // good
+if (!strncmp(string1, string2, length)) // bad
 
-	uint32_t count = ...
-	if (count == 0) // good
-	if (count != 0) // good
-	if (!count) // bad
-	if (count) // bad
+uint32_t count = ...
+if (count == 0) // good
+if (count != 0) // good
+if (!count) // bad
+if (count) // bad
 
-	NSNumber *number = ...
-	if (number == nil) // good
-	if (number != nil) // good
-	if (!number) // bad
-	if (number) // bad
+NSNumber *number = ...
+if (number == nil) // good
+if (number != nil) // good
+if (!number) // bad
+if (number) // bad
 
-	BOOL result = ...
-	result = (state & (1 << index)) != 0; // good
-	result = (state & (1 << index)); // bad
+BOOL result = ...
+result = (state & (1 << index)) != 0; // good
+result = (state & (1 << index)); // bad
+```
 
 In other words, implicit testing should only be used for what are conceptually boolean results. Static typed languages like Haskell and Java get this right and enforce this in the compiler, but we are stuck with C's legacy behavior.
 
@@ -238,8 +252,10 @@ Method names should follow Cocoa's guidelines whenever possible. For categories 
 
 For *IBAction*'s, method names should start with a verb describing the action rather than describing the control invoking it:
 
-	- (IBAction)cancelButtonClicked:(id)__unused sender // bad
-	- (IBAction)cancelSearch:(id)__unused sender // good
+```objc
+- (IBAction)cancelButtonClicked:(id)__unused sender // bad
+- (IBAction)cancelSearch:(id)__unused sender // good
+```
 
 Note that for methods marked with *IBAction*, Xcode's Interface Builder may have a difficult time parsing the method if an attribute like *__unused* is provided. This is Xcode's fault (rdar://21168276); just temporarily leave the attribute out when hooking the action.
 
@@ -255,11 +271,13 @@ If a method or function takes a pointer to a non-Objective-C object, it should b
 
 Do not mutate a local variable's value for another purpose whenever possible. For example, this is good:
 
-	NSError *error = nil;
-	if (![doSomethingAndGetError:&error]) ...
-	
-	NSError *error2 = nil;
-	if (![doSomethingElseAndGetError:&error2]) ...
+```objc
+NSError *error = nil;
+if (![doSomethingAndGetError:&error]) ...
+
+NSError *error2 = nil;
+if (![doSomethingElseAndGetError:&error2]) ...
+```
 	
 We could have re-used *error* instead of declaring *error2*, but this could make our code less clear. This matters greatly as code becomes more complex, and reasoning about when a variable is re-assigned through all potential pathways becomes difficult. This not only applies to errors but any other kinds of variable as well.
 
@@ -273,14 +291,16 @@ Global variables (except for constants) should almost never be used. When they a
 
 Singletons are only allowed for classes that can't be instantiated more than once due to global state they may encapsulate such as in the example mentioned above. If a singleton class is created, its class creator method may only be called once during the application's lifetime. This enforces that we must explicitly pass the object to every component that needs it. Because singletons can only be instantiated once, they can not be deallocated either. Thus, our singleton pattern looks like:
 
-	+ (instancetype)createInterpreterOnce
-	{
-		static ZGScriptingInterpreter *scriptingInterpreter;
-		assert(scriptingInterpreter == nil);
-		
-		scriptingInterpreter = [[[self class] alloc] init];
-		return scriptingInterpreter;
-	}
+```objc
++ (instancetype)createInterpreterOnce
+{
+	static ZGScriptingInterpreter *scriptingInterpreter;
+	assert(scriptingInterpreter == nil);
+	
+	scriptingInterpreter = [[[self class] alloc] init];
+	return scriptingInterpreter;
+}
+```
 
 Note that static local and global variables are zero initialized.
 
