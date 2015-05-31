@@ -52,10 +52,10 @@ Moving on, the categories that I think the code can improve is:
 * **Documentation** - Currently almost none exists
 * **Refactoring/Rewriting/Improving** - Always some code that needs to be designed better
 * **Unit Tests** - Automated testing for functionality is good
-* **Bug Fixes** - Users like these
+* **Bug Fixes** - Developers and users like these
 * **Feature Additions** - Users like these a lot
 
-The [Issues](https://github.com/zorgiepoo/Bit-Slicer/issues) page includes a list of some tasks that may be worth considering.
+The [Issues](https://github.com/zorgiepoo/Bit-Slicer/issues) page includes a list of some tasks that may be worth considering. It is also worth checking if an issue has been worked on in one of the repositories' branches.
 
 When thinking about writing or altering something with a significant amount of changes, contacting and discussing them with me first is probably a good idea. In fact, creating an issue first stating you want to work on a task is recommended.
 
