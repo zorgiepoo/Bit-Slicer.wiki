@@ -108,9 +108,9 @@ NSString *foo;
 int32_t bar;
 ```
 
-*Rationale*: If I wanted to change bar's type to *NSNumber*, the bad example would require re-adjusting the spacing, which is the *suckers game*. Readability benefits that come from this type of alignment are overrated, and can often be written in another clear way.
+*Rationale*: If I wanted to change bar's type to *NSNumber*, the bad example would require re-adjusting the spacing, which I will call the *suckers game*. Readability benefits that come from this type of alignment are overrated, and can often be written in another clear way.
 
-Objective-C message calls are encouraged be on a single line whenever possible. Adjusting your editor so that line wrap is enabled is recommended because no maximum number of characters per line limit exists.
+Objective-C message calls are encouraged to be on a single line whenever possible. Adjusting your editor so that line wrap is enabled is recommended because no maximum number of characters per line limit exists.
 
 Separating message calls onto different lines can be done when it may increase readability. However, contrary to popular belief, message calls should *not* be aligned by passed-in arguments, but by its selector:
 
@@ -127,7 +127,7 @@ _debuggerController =
 
 Note that the message call should *not* be indented one level passed the variable assignment because Xcode doesn't do that automatically, and it's not needed anyway. If more levels of indentation are needed, then break up the expression instead of going down to deeper levels, or have some expressions be on the same line.
 
-In this case, the lines after the receiver are aligned by a single space after indenting with tabs, which Xcode does automatically. This is one of the rare instances alignment is allowed because it does not play into the suckers game above.
+In this case, the lines after the receiver are aligned by a single space after indenting with tabs, which Xcode does automatically. This is one of the rare instances alignment is allowed because it does not play into the *suckers game* above.
 
 Functions should also *not* be written as:
 
@@ -233,7 +233,7 @@ Instance variables are also zero-initialized in Objective-C. Initializing boolea
 
 ###Properties
 
-Prefer properties to be *nonatomic* whenever possible. Never explicitly leave out if a property is *nonatomic* or *atomic*. Code that does this make the intent of what the property *should* be very unclear. Due to an enforced compiler warning, this is fortunately difficult to leave out.
+Prefer properties to be *nonatomic* whenever possible. Never explicitly leave out if a property is *nonatomic* or *atomic*. Code that does this makes the intent of what the property *should* be very unclear. Due to an enforced compiler warning, this is fortunately difficult to leave out.
 
 *retain* should never be used unless dealing with non-ARC code.
 
@@ -273,6 +273,12 @@ Note that for methods marked with *IBAction*, Xcode's Interface Builder may have
 
 Types like *int*, *unsigned int*, *long*, *short* should generally not ever be used unless working with an API that uses them. Prefer *int32_t*, *uint32_t*, *uint8_t*, etc. *NSInteger* and *NSUInteger* are also fine to use when working with a Cocoa API and sometimes fine for a generic integer type. If the type should be unsigned, use an appropriate unsigned type.
 
+###Window/View Management
+
+Never use *awakeFromNib* for anything, ever. For a window, a *NSWindowController* should be used which has a *windowDidLoad* method.
+
+When creating a new *NSWindow + NSWindowController + xib*, Xcode might auto-enable the window's properties "*Visible at Launch*" and "*Release When Closed*" - these properities, however, should ***always be disabled***.
+
 ###Comments
 
 /\* \*/ comments should be avoided whenever possible due to being unable to nest them. They are, however, suitable for source file information at the top of the file. // is preferred elsewhere. Learn to love *command /* shortcut. Don't try to align comments as discussed earlier. *#ifdef 0* comments most likely shouldn't be used.
@@ -297,7 +303,7 @@ if (![doSomethingElseAndGetError:&error2]) ...
 	
 We could have re-used *error* instead of declaring *error2*, but this could make our code less clear. This matters greatly as code becomes more complex, and reasoning about when a variable is re-assigned through all potential pathways becomes difficult. This not only applies to errors but any other kinds of variable as well.
 
-Also with the error example above, don't touch the error object unless the method returned a failure result.
+Also with the error example above, don't touch the error object unless the method returned a failure result (otherwise you can crash from some of AppKit's methods).
 
 The ternary operator is encouraged for enforcing one-time assignment as long as the expression is readable. *NSArrayAdditions.m* also has some methods eliminating the need to write tedious code to retrieve elements from an array, to also achieve one-time assignment.
 
