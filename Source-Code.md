@@ -7,7 +7,7 @@ In the *Release* scheme, my Developer ID is used for signing, which requires int
 
 Other than the steps involved with signing the code, building the project should be simple. If it is not simple to build, please file a bug.
 
-Building is only supported on the latest official OS X version and latest stable Xcode installation. When doing OS X Cocoa development, being on an older version and using older SDKs is not very viable, except for testing & backwards compatibility purposes.
+Currently, building is supported on the 10.10 and 10.9 SDKs.
 
 ##Hacking on the Code
 
