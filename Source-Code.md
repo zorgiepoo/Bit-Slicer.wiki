@@ -63,7 +63,7 @@ Patches can be created and submitted via a pull request. For those unfamiliar wi
 
 They can also be submitted by creating a patch file, which works nicely for simple patches.
 
-Before writing anything, please check the project's code style below.
+Before writing anything, please check the project's code style below and also check this project's [Code of Conduct](https://github.com/zorgiepoo/Bit-Slicer/blob/master/CODE_OF_CONDUCT.md).
 
 ##Code Style & Practices
 
