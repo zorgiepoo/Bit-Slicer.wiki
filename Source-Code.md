@@ -74,7 +74,7 @@ First, programmers should be familiar with [Apple's Coding Guidelines](https://d
 
 If a topic about style or practices is not mentioned below, check against the code base to see how it may be considered. Although keep in mind, some of the code might not be updated yet to reflect the guidelines here.
 
-Lastly, I realize style and practices can lead up to personal debate, but this is how they are done here.
+Lastly, I realize style and practices can lead up to personal debate, but this is how they are intended to be done here. On a final note, some or large amounts of the code may not be that good yet or reflect the guidelines. This may be inevitable.
 
 ###Indentation
 Tab characters are used for indentation. Spaces should never be used, except when using a 3rd party source file as a dependency that uses them.
