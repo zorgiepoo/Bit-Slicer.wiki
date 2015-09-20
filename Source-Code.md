@@ -7,7 +7,7 @@ In the *Release* scheme, my Developer ID is used for signing, which requires int
 
 Other than the steps involved with signing the code, building the project should be simple. If it is not simple to build, please file a bug.
 
-Currently, building is supported on the 10.10 and 10.9 SDKs.
+Building is only supported using the latest SDK
 
 ##Hacking on the Code
 
@@ -308,6 +308,18 @@ Also with the error example above, don't touch the error object unless the metho
 The ternary operator is encouraged for enforcing one-time assignment as long as the expression is readable. *NSArrayAdditions.m* also has some methods eliminating the need to write tedious code to retrieve elements from an array, to also achieve one-time assignment.
 
 *enum*'s should be used whenever applicable. They should always be used with *NS_ENUM* or *NS_OPTIONS* in Objective-C. Use *NSInteger* if unsure about what type to assign an enum; this is often the type associated with UI tags.
+
+###Generics
+
+Obj-C Generics should be used whenever possible for `NSArray`, `NSDictionary`, `NSCache`, etc.
+
+###Nullability
+
+Obj-C headers should be wrapped around `NS_ASSUME_NONNULL_BEGIN` and `NS_ASSUME_NONNULL_END` and use the `nullable` and `_Nullable` attributes for marking what needs to be nullable.
+
+All instance variables, except for outlets, should explicitly be marked as `_Nullable` or `_Nonnullable`. Deciding which attribute to use should be based on what the value can be *after* the object has been initialized (via an -init type method).
+
+The helper `ZGUnwrapNullableObject(...)` can be used for forcefully converting a `_Nullable` to a `_Nonnullable`, raising an assertion if the value is NULL. This is similar to Swift's ! unwrapping.
 
 ###Globals & Singletons
 
