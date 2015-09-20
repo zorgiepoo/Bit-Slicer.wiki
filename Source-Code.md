@@ -317,9 +317,9 @@ Obj-C Generics should be used whenever possible for `NSArray`, `NSDictionary`, `
 
 Obj-C headers should be wrapped around `NS_ASSUME_NONNULL_BEGIN` and `NS_ASSUME_NONNULL_END` and use the `nullable` and `_Nullable` attributes for marking what needs to be nullable.
 
-All instance variables, except for outlets, should explicitly be marked as `_Nullable` or `_Nonnullable`. Deciding which attribute to use should be based on what the value can be *after* the object has been initialized (via an -init type method).
+All instance variables, except for outlets, should explicitly be marked as `_Nullable` or `_Nonnull`. Deciding which attribute to use should be based on what the value can be *after* the object has been initialized (via an -init type method).
 
-The helper `ZGUnwrapNullableObject(...)` can be used for forcefully converting a `_Nullable` to a `_Nonnullable`, raising an assertion if the value is NULL. This is similar to Swift's ! unwrapping.
+The helper `ZGUnwrapNullableObject(...)` can be used for forcefully converting a `_Nullable` to a `_Nonnull`, raising an assertion if the value is NULL. This is similar to Swift's ! unwrapping.
 
 ###Globals & Singletons
 
