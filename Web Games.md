@@ -4,7 +4,7 @@ Most of the time, for integers, one has to search for the desired value multipli
 
 ##Target Choice
 
-Web browsers may host Flash or other plug-ins in a separate process than the main application. For example, for Safari one may have to select the target as "WebKitPluginHost" or "Flash Player"". Chrome, on the other hand, creates a new process per tab so you have to pick the correct corresponding one.
+Web browsers may host Flash and other plug-ins in a separate process than the main application. Google Chrome, for example, creates a new process per tab; take a look at *Window -> Task Manager* in Chrome's menu bar to find which process ID corresponds to what webpage.
 
 ##System Integrity Protection (SIP)
 
