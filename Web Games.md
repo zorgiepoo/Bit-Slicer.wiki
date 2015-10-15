@@ -8,6 +8,6 @@ Web browsers may host Flash and other plug-ins in a separate process than the ma
 
 ##System Integrity Protection (SIP)
 
-Starting from OS X 10.11 (El Capitan) or later, because of a security feature Apple introduced called [System Integrity Protection](https://en.wikipedia.org/wiki/System_Integrity_Protection), Bit Slicer can no longer be used to target Safari.
+Starting from OS X 10.11 (El Capitan) or later, because of a security feature Apple introduced called [System Integrity Protection](https://en.wikipedia.org/wiki/System_Integrity_Protection), Bit Slicer can no longer be used to target Safari or any Apple's other applications.
 
 The easiest way to work around this is to use another web browser like Chrome or Firefox instead. For more advanced users that know how to disable SIP (not recommended), see [this issue](https://github.com/zorgiepoo/Bit-Slicer/issues/17) for how to toggle Bit Slicer's filtering.
