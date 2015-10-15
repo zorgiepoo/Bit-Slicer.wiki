@@ -8,7 +8,7 @@
 - [[Pointers]]
 - [[Search Windows]]
 - [[Pausing Targets]]
-- [[Flash Games]]
+- [[Web Games]]
 
 **Memory**
 
