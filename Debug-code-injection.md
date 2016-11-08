@@ -31,3 +31,19 @@ class Script(object):
         debug.writeBytes(ADDRESS_TO_HOOK_INTO, self.originalBytes)
         vm.deallocate(self.destinationAddress)
 ```
+
+Another Example:
+```python
+#Inject our code
+from bitslicer import VirtualMemoryError, DebuggerError
+
+class Script(object):
+    def __init__(self):
+        ADDRESS_TO_HOOK_INTO = vm.base() + 0x969FA #pointing to some instruction in memory
+        self.destinationAddress = vm.allocate()
+        self.originalBytes = debug.bytesBeforeInjection(ADDRESS_TO_HOOK_INTO, self.destinationAddress)
+        debug.injectCode(ADDRESS_TO_HOOK_INTO, self.destinationAddress, self.originalBytes + debug.assemble("\n".join(['add edx, 0x1','mov [ecx+0x18],edx','mov edx, [ecx+0x8]'])))
+    def finish(self):
+        debug.writeBytes(ADDRESS_TO_HOOK_INTO, self.originalBytes)
+        vm.deallocate(self.destinationAddress)
+```
