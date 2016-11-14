@@ -5,7 +5,7 @@ The following guide is for finding Pointer->Offset->Offset (etc)
 2. Once you find it, right click, and press “_Watch write accesses_”. Go back to game and increase/decrease the value.
 
 3. Right click on the shown instructions, press "_Show in Debugger_". 
-_In the example below, my address was 0x6EDD0_ Place a break point on the address.
+_In the example below, my address was 0x6EDD0_. Place a break point on the address.
 _NOTE:_ If the address is `move eax, [ESI+0x2a4]` then ESI should now be showing the address below.
 
 4. Add the ESI address to addresses table, right click, “Search Pointer to Variable”
