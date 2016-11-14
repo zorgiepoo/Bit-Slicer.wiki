@@ -18,9 +18,9 @@ If it is, then you have to Debug Break the `push edp` to see what that address i
 
 7. All pointers to EDP now show.
 
-- The final pointer->offset->offset (etc) address should look like `[[edp_pointer]+0x8]+0x2a4`
+- The final pointer->offset->offset address should look like `[[edp_pointer]+0x8]+0x2a4`
 - If you need to, you can continue this with [[[[pointer]+offset]+offset]+offset]+offset (etc)
 
 _Replace edp_pointer with found pointer._
 
-![](https://s16.postimg.org/ntd1phmzp/point_offsets_part2.png)
+[![](https://s16.postimg.org/ntd1phmzp/point_offsets_part2.png)](https://s16.postimg.org/ntd1phmzp/point_offsets_part2.png)
