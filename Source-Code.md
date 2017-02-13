@@ -3,7 +3,7 @@ Code signing is required to gain sufficient privilleges to using *task_for_pid()
 
 In the *Debug* scheme, a self-signed certificate is used for signing, which only works locally. Please follow [these instructions](https://github.com/zorgiepoo/Bit-Slicer/wiki/Code-Signing) to set that up.
 
-In the *Release* scheme, my Developer ID is used for signing, which requires internet connectivity and works for distribution.
+In the *Release* scheme, no signing is involved (I have not found setting a code signing identity worth it). This build will not function properly at runtime until it is signed. I use the `codesign` command line tool by passing my Developer ID certificate, which will require internet connectivity. The app will need to be signed in a `--deep` manner.
 
 Other than the steps involved with signing the code, building the project should be simple. If it is not simple to build, please file a bug.
 
