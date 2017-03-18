@@ -1,4 +1,4 @@
-#Read/Write Instruction Bytes
+# Read/Write Instruction Bytes
 
 * debug.readBytes(*memoryAddress*, *size*)
 * debug.writeBytes(*memoryAddress*, *buffer*)
