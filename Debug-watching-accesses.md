@@ -1,4 +1,4 @@
-#Watching Address Accessess
+# Watching Address Accessess
 
 * debug.watchWriteAccesses(*memoryAddress*, *numberOfBytes*, *callback*)
 * debug.watchReadAndWriteAccesses(*memoryAddress*, *numberOfBytes*, *callback*)
@@ -15,7 +15,7 @@ Finally, you can remove watching for accesses by passing the *memoryAddress* you
 
 *debug.watchWriteAccesses* and *debug.watchReadAndWriteAccesses* raise *bitslicer.DebuggerError* if a watchpoint could not be added or a *ValueError* if the *callback* is not callable.
 
-Example:
+## Example
 ```python
 ##Watch Data!
 import bitslicer
