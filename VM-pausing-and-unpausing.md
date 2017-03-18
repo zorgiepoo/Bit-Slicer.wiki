@@ -1,4 +1,4 @@
-#Pausing and Unpausing
+# Pausing and Unpausing
 
 * vm.pause()
 * vm.unpause()
