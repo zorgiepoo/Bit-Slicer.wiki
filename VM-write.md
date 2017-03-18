@@ -1,8 +1,8 @@
-#Virtual Memory
+# Virtual Memory
 
 Below are functions used to write data into a target process. Note that these functions can only succeed if the address that is being written at resides in a page that has writable [[protection|VM protection]] set.
 
-##Writing Integral Types
+## Writing Integral Types
 
 * vm.writeInt8(*memoryAddress*, *value*)
 * vm.writeUInt8(*memoryAddress*, *value*)
@@ -18,7 +18,7 @@ Writes an integer or pointer *value* at *memoryAddress*. 'U' means Unsigned.
 
 Raises *bitslicer.VirtualMemoryError* if unable to write the number of required bytes at *memoryAddress*.
 
-##Writing Fractional Types
+## Writing Fractional Types
 
 * vm.writeFloat(*memoryAddress*, *value*)
 * vm.writeDouble(*memoryAddress*, *value*)
@@ -27,7 +27,7 @@ Writes a float or double *value* to *memoryAddress*
 
 Raises *bitslicer.VirtualMemoryError* if unable to write the number of required bytes at *memoryAddress*.
 
-##Writing String Types
+## Writing String Types
 
 * vm.writeString8(*memoryAddress*, *buffer*)
 * vm.writeString16(*memoryAddress*, *buffer*)
