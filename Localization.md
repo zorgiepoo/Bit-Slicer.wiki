@@ -1,8 +1,8 @@
-##Introduction
+## Introduction
 
 Bit Slicer can be localized, or translated, into different languages. This document explains how one may want to translate Bit Slicer into a language different than English.
 
-##Setting Up a Language
+## Setting Up a Language
 Bit Slicer 1.7.2 or later is required for making localizations. When in doubt, make sure the latest official version is installed.
 
 1. Navigate to the 'Bit Slicer' application in Finder.
@@ -12,7 +12,7 @@ Bit Slicer 1.7.2 or later is required for making localizations. When in doubt, m
 5. Duplicate the en folder and rename the copy to the [language code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) you want to localize into (e.g: es is for Spanish)
 6. That's it. Be cautious about updating the localized application to a newer version; that will overwrite the changes you'll make!
 
-##Translating
+## Translating
 
 First, the language that is being localized must be set as the preferred and primary language in System Preferences - Language & Region.
 
@@ -42,7 +42,7 @@ Re-run the application, navigate to Memory -> Dump All Memory in the menu bar, a
 
 All the keys are in camelCase style, with the exception for the keys in the Localizable file. A couple of files (with .stringsdict extension) are also not strings files but XML files used for handling pluralization (more on that later).
 
-##Strings Structure
+## Strings Structure
 
 All files with the .strings file extension are actually called tables, each which contain many string definitions.  
 
@@ -74,7 +74,7 @@ Some last notes:
 * Keys that have Notification in them refer to notifications sent to OS X when Bit Slicer is not active.
 * Some keys and values refer to contextual (right click) menu items.
 
-##Pluralization
+## Pluralization
 
 Some languages have different pluralization rules. For example, in English if we use the sentence:
 
@@ -139,7 +139,7 @@ Pet cats
 Pet cat
 ```
 
-##Support
+## Support
 
 If any difficulties arise, please feel free to [contact me](http://zorg.tejat.net), or create a [public issue](https://github.com/zorgiepoo/Bit-Slicer/issues) where we can have a discussion. Chances are I may have to alter the sizes of controls in Bit Slicer to have some text show up correctly.
 
