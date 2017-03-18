@@ -1,7 +1,7 @@
-##Building from Xcode
-Code signing is required to gain sufficient privilleges to using *task_for_pid()*, which allows Bit Slicer to access any user-level process.
+## Building from Xcode
+Code signing is required to gain sufficient privileges to using *task_for_pid()*, which allows Bit Slicer to access any user-level process.
 
-In the *Debug* scheme, a self-signed certificate is used for signing, which only works locally. Please follow [these instructions](https://github.com/zorgiepoo/Bit-Slicer/wiki/Code-Signing) to set that up.
+In the *Debug* scheme, a self-signed certificate is used for signing, which only works locally. Please follow [[these instructions|Code-Signing]] to set that up.
 
 In the *Release* scheme, no signing is involved (I have not found setting a code signing identity worth it). This build will not function properly at runtime until it is signed. I use the `codesign` command line tool by passing my Developer ID certificate, which will require internet connectivity. The app will need to be signed in a `--deep` manner.
 
@@ -9,14 +9,14 @@ Other than the steps involved with signing the code, building the project should
 
 Building is only supported using the latest SDK
 
-##Hacking on the Code
+## Hacking on the Code
 
 First, before we go further, a prerequisite to understanding the code is having some experience with using Objective-C and Cocoa.
 
 The application's life starts out in **ZGAppController.m** which initializes all of the components in no particular order:
 
 * **ZGAppUpdaterController** - handles updating the app to the next available version
-* **ZGDocumentController** - handles creating the document based system for [Search Documents](Search-Windows)
+* **ZGDocumentController** - handles creating the document based system for [[Search Documents|Search-Windows]]
 * **ZGPreferencesController** - responsible for the user preferences window
 * **ZGMemoryViewerController** - responsible for the [Memory Viewer](Memory Viewer)
 * **ZGDebuggerController** - responsible for the [Debugger Window](Debugger Window)
@@ -41,9 +41,9 @@ This may have also been found if we just searched for "pause" using Xcode's sear
 
 Still, this gives a good picture of how the architecture works. Identifying what component uses another can usually be traversed somewhat sensibly.
 
-##Contributing
+## Contributing
 
-One of the coolest aspects about open source software is that anyone can contribute code to them. My first open source contribution was for a similiar kind of modding utility that had been abandoned. I started out knowing nothing about the program or its code, but spent enough time to learn how parts of it work, and eventually was able to provide patches that the developer accepted.
+One of the coolest aspects about open source software is that anyone can contribute code to them. My first open source contribution was for a similar kind of modding utility that had been abandoned. I started out knowing nothing about the program or its code, but spent enough time to learn how parts of it work, and eventually was able to provide patches that the developer accepted.
 
 Knowing that I may not be able to work on this project forever, I hope that others, including those who don't have a good grasp on using the application now, can feel comfortable trying to dive in the code. As always, feel free to contact me for any sort of help.
 
@@ -65,9 +65,9 @@ They can also be submitted by creating a patch file, which works nicely for simp
 
 Before writing anything, please check the project's code style below and also check this project's [Code of Conduct](https://github.com/zorgiepoo/Bit-Slicer/blob/master/CODE_OF_CONDUCT.md).
 
-##Code Style & Practices
+## Code Style & Practices
 
-###Intention
+### Intention
 Before writing or altering any existing code, familiarity with how and why the code is written the way it is (or should be written in many cases) must first be understood. This is also a document to help myself write code consistently.
 
 First, programmers should be familiar with [Apple's Coding Guidelines](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html).
@@ -76,12 +76,12 @@ If a topic about style or practices is not mentioned below, check against the co
 
 Lastly, I realize style and practices can lead up to personal debate, but this is how they are intended to be done here. On a final note, some or large amounts of the code may not be that good yet or reflect the guidelines. This may be inevitable.
 
-###Indentation
+### Indentation
 Tab characters are used for indentation. Spaces should never be used, except when using a 3rd party source file as a dependency that uses them.
 
 When creating or adding a new source file, the indentation setting should be set for it via Xcode's File Inspector. That way, Xcode will respect the indentation settings regardless of the user's preferences.
 
-###Alignment
+### Alignment
 Alignment past other text should be avoided at all cost.
 
 This is bad:
@@ -150,7 +150,7 @@ int32_t doSomething
 	
 But avoid this when it's not very advantageous.
 
-###Spacing
+### Spacing
 Arithmetic operations should never be written as x+y*z but as x + y * z or x + (y * z). Spacing between operands is required. Use parentheses to improve clarity.
 
 To show how spacing is done elsewhere:
@@ -169,10 +169,10 @@ return (foo > 0 ? bar : baz) // ()'s ok for long expressions
 
 When in doubt, look at the source code files to see how spacing may be done for a particular construct.
 
-###Braces
+### Braces
 Open and close braces should be on separate lines. The exception to this is Objective-C Blocks, which should always have an open brace on the same line as the code before it. This is partially because Blocks are usually inlined, but also because Xcode can't deal with such code otherwise very well.
 
-###Evaluation Testing
+### Evaluation Testing
 
 ```objc
 BOOL isHungry = ...
@@ -217,7 +217,7 @@ When comparing a variable with a constant expression, the variable should be on 
 
 Omitting braces around an *if (...)* statement is only fine when the line to execute is on the same line as the *if (...)*. When in doubt, use braces everywhere.
 
-###Instance Variables
+### Instance Variables
 
 Instance variable names should be prefixed with _ due to modern Cocoa guidelines and automatic synthesizing. Instance variables should be avoided in the header file, and should be put in an @implementation { ... } block whenever possible. Private instance variables should also be preferred over private properties whenever possible for a few reasons:
 
@@ -231,7 +231,7 @@ For outlets, we generally don't want to use *__weak*. The default (strong) works
 
 Instance variables are also zero-initialized in Objective-C. Initializing booleans to *NO*, integers to zero, or pointers to *nil* or *NULL* is redundant. When possible, variables should even be named so that they take advantage of the values being initially zero'd out.
 
-###Properties
+### Properties
 
 Prefer properties to be *nonatomic* whenever possible. Never explicitly leave out if a property is *nonatomic* or *atomic*. Code that does this makes the intent of what the property *should* be very unclear. Due to an enforced compiler warning, this is fortunately difficult to leave out.
 
@@ -241,14 +241,14 @@ Prefer properties to be *nonatomic* whenever possible. Never explicitly leave ou
 
 *weak* should be preferred over *assign* whenever possible.
 
-###Dot Syntax
+### Dot Syntax
 
 Dot syntax is usually encouraged where it may improve readability and save typing. Two cases exist where it should *not* be used, however:
 
 1. When calling a method on *self* where the method's implementation (or its property declaration) exists in the same file. It's important to clarify that such a type of method may be expensive to call and more importantly that it does have a custom implementation *right here*. Of course, if instance variable access can work, then that should be used instead.
 2. On AppKit's singleton classes (eg: don't do *NSWorkspace.sharedWorkspace*)
 
-###Variable Names
+### Variable Names
 
 Variable names should be *camelCase* and descriptive. No hungarian notation is allowed. One letter variable names are almost never allowed, even for counters/indexing. Abbreviations are usually not allowed.
 
@@ -256,7 +256,7 @@ With Cocoa types, suffixing the variable name with the kind of object is often d
 
 See Cocoa's guidelines on naming variables.
 
-###Method Names
+### Method Names
 
 Method names should follow Cocoa's guidelines whenever possible. For categories on Cocoa's classes, method names must be prefixed.
 
@@ -269,21 +269,21 @@ For *IBAction*'s, method names should start with a verb describing the action ra
 
 Note that for methods marked with *IBAction*, Xcode's Interface Builder may have a difficult time parsing the method if an attribute like *__unused* is provided. This is Xcode's fault (rdar://21168276); just temporarily leave the attribute out when hooking the action.
 
-###Types
+### Types
 
 Types like *int*, *unsigned int*, *long*, *short* should generally not ever be used unless working with an API that uses them. Prefer *int32_t*, *uint32_t*, *uint8_t*, etc. *NSInteger* and *NSUInteger* are also fine to use when working with a Cocoa API and sometimes fine for a generic integer type. If the type should be unsigned, use an appropriate unsigned type.
 
-###Window/View Management
+### Window/View Management
 
 Never use *awakeFromNib* for anything, ever. For a window, a *NSWindowController* should be used which has a *windowDidLoad* method.
 
 When creating a new *NSWindow + NSWindowController + xib*, Xcode might auto-enable the window's properties "*Visible at Launch*" and "*Release When Closed*" - these properities, however, should ***always be disabled***.
 
-###Comments
+### Comments
 
 /\* \*/ comments should be avoided whenever possible due to being unable to nest them. They are, however, suitable for source file information at the top of the file. // is preferred elsewhere. Learn to love *command /* shortcut. Don't try to align comments as discussed earlier. *#ifdef 0* comments most likely shouldn't be used.
 
-###Constants & Immutability
+### Constants & Immutability
 
 Variables should always be initialized when declaring them, or right after declaring them.
 
@@ -309,11 +309,11 @@ The ternary operator is encouraged for enforcing one-time assignment as long as 
 
 *enum*'s should be used whenever applicable. They should always be used with *NS_ENUM* or *NS_OPTIONS* in Objective-C. Use *NSInteger* if unsure about what type to assign an enum; this is often the type associated with UI tags.
 
-###Generics
+### Generics
 
 Obj-C Generics should be used whenever possible for `NSArray`, `NSDictionary`, `NSCache`, etc.
 
-###Nullability
+### Nullability
 
 Obj-C headers should be wrapped around `NS_ASSUME_NONNULL_BEGIN` and `NS_ASSUME_NONNULL_END` and use the `nullable` and `_Nullable` attributes for marking what needs to be nullable.
 
@@ -321,7 +321,7 @@ All instance variables, except for outlets, should explicitly be marked as `_Nul
 
 The helper `ZGUnwrapNullableObject(...)` can be used for forcefully converting a `_Nullable` to a `_Nonnull`, raising an assertion if the value is NULL. This is similar to Swift's ! unwrapping.
 
-###Globals & Singletons
+### Globals & Singletons
 
 Global variables (except for constants) should almost never be used. When they are used, they hide dependencies and makes understanding how data is passed in the overall application difficult. Sometimes, static globals may be necessary though. One example is handling a C callback from an API that provides no context or user info parameter. If globals are used, they should be prefixed with a 'g' (eg: *gSomeVariable*).
 
@@ -342,12 +342,12 @@ This differs from traditional singleton patterns because it disallows retrieving
 
 Lastly, if an *AppKit* Singleton class (one that allows retrieving its instance multiple times) doesn't have to be used as a singleton (eg: *NSFileManager*), then it probably shouldn't be used as one.
 
-###Communications Between Objects
-First, [this is a good article](https://objcsharp.wordpress.com/2013/08/28/why-nsnotificationcenter-is-bad/) describing the merits on the different ways of communicating between objects. The Delegation (with protocols) and Callback Pattern are the most preferrable approaches; all others should generally be avoided when possible, especially KVO and NSNotificationCenter which makes some or all data-flow implicit.
+### Communications Between Objects
+First, [this is a good article](https://objcsharp.wordpress.com/2013/08/28/why-nsnotificationcenter-is-bad/) describing the merits on the different ways of communicating between objects. The Delegation (with protocols) and Callback Pattern are the most preferable approaches; all others should generally be avoided when possible, especially KVO and NSNotificationCenter which makes some or all data-flow implicit.
 
 All of these are last resort methods though. They are used to reduce the amount of knowledge classes need to know about each other. If two classes can avoid having both know about each other, that may be the best direction to go.
 
-###Warnings, Warnings, Errors on the Wall
+### Warnings, Warnings, Errors on the Wall
 Compared to other projects, the compiler warning are set pretty high, starting with *\-Weverything* and disabling around 10 warnings. This may mean that code can be a little more difficult to write (eg: marking unused variables, using a weakly referenced variable multiple times), but preventing as many mistakes as possible and writing correct code turns out to be very worth it.
 
 Often, when one is writing code and thinks a warning needs to be disabled, it doesn't; so don't be tempted to quickly give into ignoring the warning.
