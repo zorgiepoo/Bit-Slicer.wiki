@@ -1,7 +1,7 @@
-##Purpose
+## Purpose
 Bit Slicer includes a hex-style memory viewer. It utilizes [HexFiend's](http://ridiculousfish.com/hexfiend/) framework. The memory viewer is useful for inspecting memory on a larger scale than in a search document.
 
-##Viewing Memory
+## Viewing Memory
 Open the viewer by navigating to *Memory -> Show Memory Viewer* in the menubar. Select the desired target process, and enter a memory address to browse around.
 
 *Memory -> Show Data Inspector* can help inspect integers and floating point values from the viewer.
