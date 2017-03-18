@@ -1,4 +1,4 @@
-#Allocation and Deallocation
+# Allocation and Deallocation
 
 * vm.allocate(*numberOfBytes=...*)
 * vm.deallocate(*memoryAddress*)
