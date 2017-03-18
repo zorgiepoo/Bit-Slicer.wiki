@@ -1,4 +1,4 @@
-#Hotkeys
+# Hotkeys
 
 To use the functions below, you will probably want to import these modules at the top of your script:
 
@@ -133,7 +133,7 @@ keymod.OPTION
 keymod.CONTROL
 ```
 
-##Registering
+## Registering
 
 * debug.registerHotkey(*keycode*, *keymodflags*, *callback*)
 * def callback(hotkeyID):
@@ -146,7 +146,7 @@ All hotkeys are automatically unregistered upon script termination.
 
 Raises *ValueError* if the callback is not callable and *bitslicer.DebuggerError* if the hotkey failed to register. This could be because the global hotkey is already in use by the user or the system.
 
-###Example:
+### Example:
 ```python
 #Hotkeys Example
 import bitslicer
@@ -164,7 +164,7 @@ class Script(object):
         debug.log("What")
 ```
 
-##Unregistering
+## Unregistering
 
 * debug.unregisterHotkey(*hotkeyID*)
 
@@ -174,7 +174,7 @@ All hotkeys are automatically unregistered upon script termination, so it is not
 
 Raises a *bitslicer.DebuggerError* if the hotkey failed to unregister or if it was never registered.
 
-##Detecting Registration
+## Detecting Registration
 
 * debug.isHotkeyRegistered(*keycode*, *keymodflags*)
 
