@@ -1,16 +1,16 @@
-##Scripting
+## Scripting
 Scripts allow you to create and run code in order to make modifications (e.g, scanning for memory, modifying values, watching for when data is accessed..)
 
 Bit Slicer uses Python for writing scripts. Before proceeding further, it may be a good idea to read up on the language a bit, otherwise feel free trying to barge in. 
 
 Using a programming editor such as Xcode, TextMate 2.0, TextWrangler, or Sublime Text is also necessary. Avoid non-programming editors like TextEdit.
 
-##Your First Script
+## Your First Script
 1. Create a new document in Bit Slicer. Choose an appropriate target application.
 2. Navigate to *Variable -> Add Variable -> Script* in the menu bar.
 3. A template script is created for you. Make sure your target process is running, and activate the 'Active' checkbox on the script. Then un-activate the script by unchecking the check box. (Don't worry, this script does nothing special as explained in steps 4 & 5)
 4. Navigate to *Debug -> Show Logs* in the menu bar. You will see your script printed out two lines in there. That's all it did.
-5. Double click on the script variable's value. This will open it into a text editor (it will use the one that is associated with python .py files). You will see a template of code already filled out. (Note: the template uses space characters by default for indentation and Python cares a lot about identation.)
+5. Double click on the script variable's value. This will open it into a text editor (it will use the one that is associated with python .py files). You will see a template of code already filled out. (Note: the template uses space characters by default for indentation and Python cares a lot about indentation.)
 
 Here is the code for reference:
 ```python
@@ -35,7 +35,7 @@ When the user deactivates your script, *finish* is called if it's implemented.
 
 If you're unfamiliar with Python and its concept of classes, *self* is basically a table used to share data from one method to another. Every method has *self* passed in as the first argument. (Just to note: this is an incomplete explanation.)
 
-##Another Example
+## Another Example
 
 Here is another more interesting example (this isn't specific to any particular game by the way, and the memory addresses used below are made up):
 ```python
