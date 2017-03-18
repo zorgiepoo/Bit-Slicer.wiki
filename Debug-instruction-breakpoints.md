@@ -1,4 +1,4 @@
-##Adding Breakpoints
+## Adding Breakpoints
 
 * debug.addBreakpoint(*memoryAddress*, *callback*)
 * debug.removeBreakpoint(*memoryAddress*)
@@ -61,7 +61,7 @@ The differences between the three stepping functions are:
 
 Raises *ValueError* if *callback* is not callable or *bitslicer.DebuggerError* in the case of *debug.stepOver* and *debug.stepOut* if unable to find the instructions to step toward.
 
-##Backtrace
+## Backtrace
 
 * debug.backtrace()
 
