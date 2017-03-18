@@ -1,4 +1,4 @@
-##Searching for Symbols
+## Searching for Symbols
 
 * debug.findSymbol(*symbolName*, *symbolOwner=None*)
 
@@ -6,7 +6,7 @@ Finds the first symbol matching *symbolName* and returns a corresponding memory 
 
 if the *symbolName* could not be found, *None* is returned.
 
-##Retrieving Symbols
+## Retrieving Symbols
 
 * debug.symbolAt(*memoryAddress*)
 
