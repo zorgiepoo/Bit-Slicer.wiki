@@ -1,4 +1,4 @@
-#Debug Logging
+# Debug Logging
 
 * debug.log(*object*)
 
