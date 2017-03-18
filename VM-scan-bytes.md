@@ -1,4 +1,4 @@
-#Scanning Bytes
+# Scanning Bytes
 
 * vm.scanByteString(*byteString*)
 * vm.scanBytes(*bytesBuffer*)
@@ -9,7 +9,7 @@ The difference between *vm.scanByteString* and *vm.scanBytes* is that the first 
 
 Raises a *BufferError* if the *byteString* or *bytesBuffer* has a length of zero or is non-contiguous.
 
-Example:
+### Example
 ```python
 addresses = vm.scanByteString("0? 01 FA 32") #this may take a bit of time
 debug.log(addresses[0]) #assuming len(addresses) > 0
