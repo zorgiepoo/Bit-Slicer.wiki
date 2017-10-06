@@ -35,12 +35,12 @@ This is the extracted debug symbol at the variable's memory address. Debug symbo
 
 	SkyCheckers __DATA (static)
 
-This indicates a [Mach-O](https://developer.apple.com/library/mac/documentation/DeveloperTools/Conceptual/MachORuntime/Reference/reference.html) segment in memory where the memory address is located at. The memory address of the variable is located in `SkyCheckers \_\_DATA segment`.
+This indicates a [Mach-O](https://developer.apple.com/library/mac/documentation/DeveloperTools/Conceptual/MachORuntime/Reference/reference.html) segment in memory where the memory address is located at. The memory address of the variable is located in `SkyCheckers __DATA segment`.
 
 Here are two common segments one may encounter:
 
-* `\_\_TEXT` which contains executable code and data meant to be read-only or constant
-* `\_\_DATA` which contains writable data
+* `__TEXT` which contains executable code and data meant to be read-only or constant
+* `__DATA` which contains writable data
 
 `SkyCheckers` is the executable image described in this example. A target will have multiple executable images each having its own segments, so this is important to note.
 
