@@ -1,11 +1,11 @@
-##API Reference
+## API Reference
 Most of the methods below can throw a particular exception type on failure. When an uncaught error is thrown, your script will be terminated and the error will be logged.
 
 Additionally, your script's *finish* method is not guaranteed to be called on error or if it's taking too long to finish (e.g, when performing some sort of intensive operation).
 
 See below for a list of functions provided so far.
 
-###Virtual Memory Functions
+### Virtual Memory Functions
 
 - [[Reading|VM read]]
 - [[Writing|VM write]]
@@ -15,7 +15,7 @@ See below for a list of functions provided so far.
 - [[Executable Base|VM base]]
 - [[Allocation/Deallocation|VM allocate and dealloacate]]
 
-###Debug Functions
+### Debug Functions
 
 - [[Logging|Debug log]]
 - [[Notifying|Debug notify]]
