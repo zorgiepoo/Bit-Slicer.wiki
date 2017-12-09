@@ -4,7 +4,7 @@ The videos listed below are for educational purposes. Concepts taught should ide
 
 Video guides that alter dozens of random variables after a single search should not be listed here. Neither should tutorials that apply modifications without an understanding of how the modifications are derived.
 
-Tutorials displaying versions of Bit Slicer prior to 1.7 should also be avoided. The level of difficulty may vary from video to video. With all that said, have fun :-).
+Tutorials displaying versions of Bit Slicer prior to 1.7 should also be avoided. The level of difficulty may vary from video to video. With all that said, hack away!
 
 ## Videos
 
