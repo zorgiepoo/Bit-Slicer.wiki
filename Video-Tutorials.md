@@ -14,4 +14,6 @@ The videos listed below are for educational purposes. Concepts taught should ide
 
 [FTL Cheat SCRAPS on Mac](https://www.youtube.com/watch?v=_q_hPM58-ls) [2:42]
 
+[How to find anyone's UserID! Geometry Dash Hack!](https://www.youtube.com/watch?v=ijMWaW0AlnY) [1:23]
+
 [Finding LocalPlayer offset on OSX (CS:GO)](https://www.youtube.com/watch?v=Uv5tJXA04zU) [20:46]
