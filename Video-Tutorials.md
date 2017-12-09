@@ -1,3 +1,11 @@
-## Video Tutorials
+## Guidelines
 
+The videos listed below are for educational purposes. Concepts taught should ideally be universal and applicable from game to game. No tutorial that alters dozens of random variables after a single search should be listed here. Neither should tutorials that apply modifications without an understanding of how the modifications are derived. With all that said, have fun :-).
 
+## Videos
+
+[How to use bit slicer #1](https://www.youtube.com/watch?v=UmwkhecBP8s) [4:13]
+
+[MacOs Game Hacking with Bit Slicer - Part 1: Searching and Scripting New Instructions](https://www.youtube.com/watch?v=z7L7XaG9rjs&t=2s) [14:20]
+
+MacOS Game Hacking with Bit Slicer - Part 2: Array of Bytes (Byte Array)[https://www.youtube.com/watch?v=3_MOueRkOPI] [9:08]
