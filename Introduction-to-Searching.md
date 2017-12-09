@@ -22,7 +22,7 @@ In the game, I make the option set to players starting with 5 lives.
 
 `cmd`+`tab` out of my game to Bit Slicer, I first set the Target to be my game. I then type 5 in the Value field, choose 32-bit Integer under Data type, and choose 'equals' for the operator. I want to find all variables that are 32-bit integers whose values are equal to 5. I then begin my search.
 
-![First Search](https://zgcoder.net/software/bitslicer/images/bitslicer_ss2_new2.png)
+![First Search](https://zgcoder.net/software/bitslicer/images/bitslicer_ss_new2.png)
 
 The screenshot above shows what happened after my first search. Many variables whose values matched 5 are returned back. It turns out that many of these variables are false positives and not what I was actually looking for.
 
