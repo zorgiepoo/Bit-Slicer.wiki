@@ -22,7 +22,7 @@ In the game, I make the option set to players starting with 5 lives.
 
 `cmd`+`tab` out of my game to Bit Slicer, I first set the Target to be my game. I then type 5 in the Value field, choose 32-bit Integer under Data type, and choose 'equals' for the operator. I want to find all variables that are 32-bit integers whose values are equal to 5. I then begin my search.
 
-![First Search](https://dl.dropboxusercontent.com/u/10108199/bitslicer_ss_new2.png)
+![First Search](https://zgcoder.net/software/bitslicer/images/bitslicer_ss2_new2.png)
 
 The screenshot above shows what happened after my first search. Many variables whose values matched 5 are returned back. It turns out that many of these variables are false positives and not what I was actually looking for.
 
@@ -35,7 +35,7 @@ How do I find which variable is the one I'm looking for out of the thousands of 
 
 So in my game, I'm going to set the option to 1 life instead of 5. In Bit Slicer, I change the value to be searched from 5 to 1, and perform another search. I repeat this as many times as necessary until I can no longer eliminate false results.
 
-![Found Value](https://dl.dropboxusercontent.com/u/10108199/bitslicer_ss2_new2.png)
+![Found Value](https://zgcoder.net/software/bitslicer/images/bitslicer_ss2_new2.png)
 
 I found the option for setting the number of lives players start with. In my case, the variable is located at 0x1A164 and it's a 32-bit integer. In this particular case, Bit Slicer is also smart enough to tag a good description to the variable. In the game, the developer named the variable `gCharacterLives`. 
 
