@@ -1,6 +1,8 @@
 ## Guidelines
 
-The videos listed below are for educational purposes. Concepts taught should ideally be universal and applicable from game to game. No tutorial that alters dozens of random variables after a single search should be listed here. Neither should tutorials that apply modifications without an understanding of how the modifications are derived. Tutorials displaying versions of Bit Slicer prior to 1.7 should also be avoided. With all that said, have fun :-).
+The videos listed below are for educational purposes. Concepts taught should ideally be universal and applicable from game to game. No tutorial that alters dozens of random variables after a single search should be listed here. Neither should tutorials that apply modifications without an understanding of how the modifications are derived.
+
+Tutorials displaying versions of Bit Slicer prior to 1.7 should also be avoided. With all that said, have fun :-).
 
 ## Videos
 
