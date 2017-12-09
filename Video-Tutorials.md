@@ -9,3 +9,5 @@ The videos listed below are for educational purposes. Concepts taught should ide
 [MacOs Game Hacking with Bit Slicer - Part 1: Searching and Scripting New Instructions](https://www.youtube.com/watch?v=z7L7XaG9rjs&t=2s) [14:20]
 
 [MacOS Game Hacking with Bit Slicer - Part 2: Array of Bytes (Byte Array)](https://www.youtube.com/watch?v=3_MOueRkOPI) [9:08]
+
+[Howto Head Soccer hack](https://www.youtube.com/watch?v=HjMbkYuCqnQ) [2:57]
