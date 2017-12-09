@@ -11,3 +11,7 @@ The videos listed below are for educational purposes. Concepts taught should ide
 [MacOS Game Hacking with Bit Slicer - Part 2: Array of Bytes (Byte Array)](https://www.youtube.com/watch?v=3_MOueRkOPI) [9:08]
 
 [Howto Head Soccer hack](https://www.youtube.com/watch?v=HjMbkYuCqnQ) [2:57]
+
+[FTL Cheat SCRAPS on Mac](https://www.youtube.com/watch?v=_q_hPM58-ls) [2:42]
+
+[Finding LocalPlayer offset on OSX (CS:GO)](https://www.youtube.com/watch?v=Uv5tJXA04zU) [20:46]
