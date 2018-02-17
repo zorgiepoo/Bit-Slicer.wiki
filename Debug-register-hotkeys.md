@@ -176,6 +176,6 @@ Raises a *bitslicer.DebuggerError* if the hotkey failed to unregister or if it w
 
 ## Detecting Registration
 
-* debug.isHotkeyRegistered(*keycode*, *keymodflags*)
+* debug.isRegisteredHotkey(*keycode*, *keymodflags*)
 
 Returns a boolean whether or not a global hotkey is registered with *keycode* and *keymodflags*. This checks hotkeys the user registered in Bit Slicer's Preferences as well as global hotkeys in use by the system.
