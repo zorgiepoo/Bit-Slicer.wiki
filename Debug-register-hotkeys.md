@@ -131,6 +131,7 @@ keymod.COMMAND
 keymod.ALPHA_LOCK
 keymod.OPTION
 keymod.CONTROL
+keymod.FUNCTION
 ```
 
 ## Registering
