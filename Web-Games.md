@@ -6,4 +6,4 @@ Most of the time, for integers, one has to search for the desired value multipli
 
 Web browsers may host Flash and other plug-ins in a separate process than the main application. Google Chrome, for example, creates a new process per tab; take a look at *Window -> Task Manager* in Chrome's menu bar to find which process ID corresponds to what webpage.
 
-Web browsers like Safari and Google Chrome may opt into [security protections](Security Protections) preventing them from being accessed by Bit Slicer.
+Web browsers like Safari and Google Chrome may opt into [security protections](Security-Protections) preventing them from being accessed by Bit Slicer.
