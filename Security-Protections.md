@@ -6,7 +6,7 @@ The feature also includes a protection used to prevent software and debuggers, l
 
 ### Filtering of Apple Applications
 
-By default, on macOS 10.11 or later, Bit Slicer doesn't show any of Apple's applications or processes. Not only are these applications are protected from the system protection above, but users also typically not interested in targeting them. This filtering can be disabled however by executing the following command in Terminal and re-launching Bit Slicer:
+By default, on macOS 10.11 or later, Bit Slicer doesn't show any of Apple's applications or processes. Not only are these applications are protected from the system protection above, but users are also typically not interested in targeting them. This filtering can be disabled however by executing the following command in Terminal and re-launching Bit Slicer:
 
 ```
 defaults write com.zgcoder.BitSlicer ZGRemoveRootlessProcessesKey -bool NO
