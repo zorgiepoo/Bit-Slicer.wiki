@@ -1,13 +1,13 @@
 ## Building from Xcode
 Code signing is required to gain sufficient privileges to using *task_for_pid()*, which allows Bit Slicer to access any user-level process.
 
-In the *Debug* scheme, a self-signed certificate is used for signing, which only works locally. Please follow [[these instructions|Code-Signing]] to set that up.
+In the *Debug* build configuration, a self-signed certificate is used for signing, which only works locally. Please follow [[these instructions|Code-Signing]] to set that up.
 
-In the *Release* scheme, no signing is involved (I have not found setting a code signing identity worth it). This build will not function properly at runtime until it is signed. I use the `codesign` command line tool by passing my Developer ID certificate, which will require internet connectivity. The app will need to be signed in a `--deep` manner.
+In the *Release* build configuration, Xcode's project settings is set to use my Developer ID Application certificate.
 
 Other than the steps involved with signing the code, building the project should be simple. If it is not simple to build, please file a bug.
 
-Building is only supported using the latest SDK
+Building is only supported using the latest SDK.
 
 ## Hacking on the Code
 
