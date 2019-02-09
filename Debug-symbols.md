@@ -1,6 +1,7 @@
 ## Searching for Symbols
 
-* debug.findSymbol(*symbolName*, *symbolOwner=None*)
+* debug.findSymbol(*symbolName*)
+* debug.findSymbol(*symbolName*, *symbolOwner*)
 
 Finds the first symbol matching *symbolName* and returns a corresponding memory address to it. If *symbolOwner* is provided, the search will be restricted to it. *symbolOwner* is an executable name like in the *vm.base* function.
 
