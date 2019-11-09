@@ -5,7 +5,7 @@ A pointer is a memory address. A pointer variable is a variable whose value is a
 Say a player found their health variable in a game. After the player dies, they notice that their health variable is no longer valid. There might be a pointer variable though that always holds the correct address of the player's health.
 
 ## Testing it out
-I wrote a small test program, [FindPointerTest](http://dl.dropbox.com/u/10108199/FindPointerTest.zip), to help understand the concept. Download the program and run it.
+I wrote a small test program, [FindPointerTest](https://zgcoder.net/software/bitslicer/dist/other/FindPointerTest.zip), to help understand the concept. Download the program and run it.
 
 1. Search and find the counter variable in Bit Slicer. Use the increase counter button to change its value.
 2. If more than one result is returned, find which variable is the actual legit one and not a dummy. This can be done by changing its value in Bit Slicer and hitting Increase Counter button to update the display. Remove all dummy results.
