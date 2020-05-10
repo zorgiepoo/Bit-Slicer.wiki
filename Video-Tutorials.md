@@ -10,6 +10,8 @@ Tutorials displaying versions of Bit Slicer prior to 1.7 should also be avoided.
 
 [How to HACK Bloons TD5 CASH on MAC Bit Slicer 2018](https://www.youtube.com/watch?v=xsT7UI1MTq4) [2:11]
 
+[Unlimited cash/items in any game! REAL & WORKING (Mac/Windows)](https://www.youtube.com/watch?v=7MLi5bBiyzM) [2:54]
+
 [MacOs Game Hacking with Bit Slicer - Part 1: Searching and Scripting New Instructions](https://www.youtube.com/watch?v=z7L7XaG9rjs&t=2s) [14:20]
 
 [MacOS Game Hacking with Bit Slicer - Part 2: Array of Bytes (Byte Array)](https://www.youtube.com/watch?v=3_MOueRkOPI) [9:08]
