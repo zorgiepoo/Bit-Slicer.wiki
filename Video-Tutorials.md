@@ -18,4 +18,6 @@ Tutorials displaying versions of Bit Slicer prior to 1.7 should also be avoided.
 
 [FTL Cheat SCRAPS on Mac](https://www.youtube.com/watch?v=_q_hPM58-ls) [2:42]
 
+[How To Hack Plants Vs Zombies Without Cheat Engine NO VIRUS](https://www.youtube.com/watch?v=m_XFnF-uhe40) [7:19]
+
 [Finding LocalPlayer offset on OSX (CS:GO)](https://www.youtube.com/watch?v=Uv5tJXA04zU) [20:46]
