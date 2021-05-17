@@ -14,6 +14,7 @@ See below for a list of functions provided so far.
 - [[Searching|VM scan bytes]]
 - [[Executable Base|VM base]]
 - [[Allocation/Deallocation|VM allocate and dealloacate]]
+- [[Virtual Memory Properties|VM Properties]]
 
 ### Debug Functions
 
