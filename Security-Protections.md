@@ -1,4 +1,4 @@
-### Searching Fails due to System Protections
+### Searching Fails in Mac App due to System Protections
 
 If an alert comes up that states searching fails due to system protections, this means Bit Slicer is unable to access this particular application's memory. This may be due to [System Integrity Protection](https://support.apple.com/en-us/HT204899) which to paraphrase is a security feature that prevents software from messing around with system owned content.
 
