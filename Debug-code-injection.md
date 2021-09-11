@@ -6,6 +6,8 @@ Returns a buffer of bytes from *sourceAddress* that will be overridden if you pl
 
 Raises *bitslicer.DebuggerError* if the call fails.
 
+This API is not currently supported on Apple Silicon Macs.
+
 ---
 
 * debug.injectCode(*sourceAddress*, *destinationAddress*, *codeBuffer*)
@@ -13,6 +15,8 @@ Raises *bitslicer.DebuggerError* if the call fails.
 Creates a hook that starts at *sourceAddress* and jumps to *destinationAddress*. At *destinationAddress*, a new *codeBuffer* is written to plus a jump back to the program's normal execution (an instruction following after *sourceAddress*). The instructions at *sourceAddress* are not preserved; if you want to preserve them, use *debug.bytesBeforeInjection*. If you want to insert them into the new code, concatenate the original buffer to your new code and pass it into *codeBuffer*. *destinationAddress* should most likely be retrieved by using *vm.allocate*. *codeBuffer* can be created by using *debug.assemble*.
 
 Raises *bitslicer.DebuggerError* if unable to inject code or *BufferError* if buffer length is 0 or non-contiguous.
+
+This API is not currently supported on Apple Silicon Macs.
 
 Example:
 
