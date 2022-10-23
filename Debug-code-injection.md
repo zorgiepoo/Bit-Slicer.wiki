@@ -6,7 +6,7 @@ Returns a buffer of bytes from *sourceAddress* that will be overridden if you pl
 
 Raises *bitslicer.DebuggerError* if the call fails.
 
-This API is not currently supported on Apple Silicon Macs.
+This API is supported on native (non-Rosetta) Apple Silicon targets on Bit Slicer 1.7.12 and later.
 
 ---
 
@@ -16,7 +16,7 @@ Creates a hook that starts at *sourceAddress* and jumps to *destinationAddress*.
 
 Raises *bitslicer.DebuggerError* if unable to inject code or *BufferError* if buffer length is 0 or non-contiguous.
 
-This API is not currently supported on Apple Silicon Macs.
+This API is supported on native (non-Rosetta) Apple Silicon targets on Bit Slicer 1.7.12 and later.
 
 Example:
 
