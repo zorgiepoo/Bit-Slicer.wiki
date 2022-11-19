@@ -1,7 +1,7 @@
 ## Storing Values
 A user can store a snapshot of a program's memory at any given time, and can make searches that compare against those values. The difference between this and a normal search is that instead of explicitly telling what value to search for, the values in memory currently are being compared against the values at the last snapshot taken.
 
-## Example Procedure
+## Example Procedures
 
 1. My player's health bar is at full health. I take a snapshot by storing all values - this can be done by hitting the Store Values button next to the search field. Initially the button looks like an empty bucket waiting to be filled with value. Once it's clicked, a variable `$StoredValue` shows up in the search field.
 2. I decrease my health by injuring myself. I search for all values that are **less than** the stored values (where I was at full health)
