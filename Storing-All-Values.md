@@ -15,8 +15,8 @@ Because one may want to store all values frequently, it is made available in the
 In Bit Slicer 1.7.12 and later, an option to automatically Store Values after every search is completed is available in the *Variable* menu. Alternatively, this option can be toggled on by clicking the Store Values button with the Option key held down. The button will show a recording symbol. An example procedure using this option may be:
 
 1. My player's health bar is at full health. I take a snapshot by storing all values by hitting the Store Values button with Option held down to also activate storing values after every subsequent search.
-2. I decrease my health by injuring myself. I search for all values that are **less than** the stored values (where I was at full health). Also, Bit Slicer automatically stored all values again.
-3. I decrease my health even further down by injuring myself again and search for all values that are **less than** the stored values from my previous search (where my health was a bit higher but not full).
+2. I decrease my health by injuring myself. I search for all values that are **less than** the stored values (where I was at full health). Also, Bit Slicer automatically took a snapshot that stored all values again.
+3. I decrease my health even further down by injuring myself again and search for all values that are **less than** the stored values since my previous search (where my health was a bit higher but not full).
 4. Rinse and Repeat. 
 
 ## Linear Expressions
