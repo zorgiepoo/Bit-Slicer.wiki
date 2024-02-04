@@ -83,4 +83,6 @@ Overall, finding pointers to variables is useful for obtaining stable variable a
 
 The three approaches and examples here for finding pointers should better help understand how to find them and how a game may use pointers. These different approaches can also all be combined at different levels for a pointer search. Sometimes you may want to quickly use a high max level, or other times you want to carefully build your way up one level at a time.
 
+The final variable address you want to find will usually contain a static base address. Bit Slicer will annotate static variables in their description and will return static results first when searching for addresses.
+
 Sometimes searching pointers can still be difficult so you may also want to consider other approaches like searching for a unique byte array pattern that is close to the data you're looking for, or watching variable accesses and debugging how the addresses are used in the debugger, or scripting any combination of this.
