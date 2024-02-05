@@ -87,4 +87,4 @@ The final variable address you want to find will usually contain a static base a
 
 Sometimes searching pointers can still be difficult so you may also want to consider other approaches like searching for a unique byte array pattern that is close to the data you're looking for, or watching variable accesses and debugging how the addresses are used in the debugger, or scripting any combination of this.
 
-In other cases you may find games that do not use pointers and uses static addresses, which requires no further work.
+In other cases you may also find games that do not use pointers and uses static addresses, which requires no further work.
