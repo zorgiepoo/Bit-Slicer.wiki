@@ -86,3 +86,5 @@ The three approaches and examples here for finding pointers should better help u
 The final variable address you want to find will usually contain a static base address. Bit Slicer will annotate static variables in their description and will return static results first when searching for addresses.
 
 Sometimes searching pointers can still be difficult so you may also want to consider other approaches like searching for a unique byte array pattern that is close to the data you're looking for, or watching variable accesses and debugging how the addresses are used in the debugger, or scripting any combination of this.
+
+In other cases you may find games that do not use pointers and uses static addresses, which requires no further work.
