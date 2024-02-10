@@ -41,7 +41,7 @@ The optional steps (steps 5 and 8) also show that you can further narrow down re
 
 ### Searching with a bigger beginning max level
 
-The first one level at a time approach started a Max Level of 1 but this second approach will start with a more opportunistic deeper Max Level.
+The first one level at a time approach started with a Max Level of 1 but this second approach will start with a more opportunistic deeper Max Level.
 
 1. Start the game and find your player's score (a 32-bit integer) in Bit Slicer. Advance in the game to increase your player's score. In the process of narrowing down the results, do not let the player hit an obstacle. If you find more than one result, find out which variable is the real one by trying to overwrite one of them and see which one updates the score. Delete the other false positive variable results.
 2. Change the search type from `value` to `address` in the toolbar. Bit Slicer should populate the search field automatically with the variable address that you found. In cases that the search address is not populated, select the variable you found and click _Variable -> Search Pointers to Variable_ from the menubar. This is also an available option if you right click on the variable.
@@ -56,7 +56,7 @@ However sometimes if you do not search for a deep enough Max Level, you may not 
 
 ### Searching one level at a time using exact offsets
 
-Until now we have been searching for pointers to variables with offsets that are `<= 2048` (2048 is the default Max Offset). This means that for every pointer expression we found like `[base_address] + offset1` or `[[base_address] + offset1] + offset2`, each `offset1`, `offset2`, etc match `0 <= offset <= 2048`. For this game, `2048` is large enough to find the pointers we want to find. `2048` is a reasonably large default but it is possible some games may require even larger offsets. However also note that larger offsets may increase the searching time.
+Until now we have been searching for pointers to variables with offsets that are `<= 2048` (2048 is the default Max Offset). This means that for every pointer expression we found like `[base_address] + offset1` or `[[base_address] + offset1] + offset2`, each `offset1`, `offset2`, `offsetN` match `0 <= offsetX <= 2048`. For this game, `2048` is large enough to find the pointers we want to find. `2048` is a reasonably large default but it is possible some games may require even larger offsets. However also note that larger offsets may increase the searching time.
 
 To better eliminate false results, we can also search for exact offsets if we are able to find them. Note this approach assumes you are familiar with [[watching variable accesses|Watching Variable Accesses]].
 
