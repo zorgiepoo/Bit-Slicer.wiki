@@ -4,9 +4,9 @@ If an alert comes up that states searching fails in a Mac App due to system prot
 
 The feature also includes a protection used to prevent software and debuggers, like Bit Slicer, from accessing or injecting code into applications that opt into it. As time progresses on, more software besides Apple's applications may sign themselves into this protection. This means that while some applications are further protected from being hampered, Bit Slicer may not be able to access and manipulate them. One way around this is to temporarily [disable the system wide protection](https://developer.apple.com/documentation/security/disabling_and_enabling_system_integrity_protection) and re-enable the protection after debugging to keep the system secure.
 
-### iOS Apps are Unsupported
+### iOS App Store Apps are Unsupported
 
-Macs with Apple Silicon can run iOS apps downloaded from the iOS App Store. These applications require [System Integrity Protection](https://support.apple.com/en-us/HT204899) and increased security protections to run on macOS. This thus means that Bit Slicer cannot be used to target any iOS app or game.
+Macs with Apple Silicon can run iOS apps downloaded from the App Store. These applications require [System Integrity Protection](https://support.apple.com/en-us/HT204899) and increased security protections to run on macOS. This thus means that Bit Slicer cannot be used to target any iOS app or game downloaded from the App Store.
 
 ### Filtering of Apple Applications
 
