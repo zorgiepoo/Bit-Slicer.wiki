@@ -6,7 +6,7 @@ The feature also includes a protection used to prevent software and debuggers, l
 
 ### iOS App Store Apps are Unsupported
 
-Macs with Apple Silicon can run iOS apps downloaded from the App Store. These applications require [System Integrity Protection](https://support.apple.com/en-us/HT204899) and increased security protections to run on macOS. This thus means that Bit Slicer cannot be used to target any iOS app or game downloaded from the App Store.
+Macs with Apple Silicon can run iOS apps downloaded from the App Store. These applications require [System Integrity Protection](https://support.apple.com/en-us/HT204899) and increased security protections to run on macOS. This thus means that Bit Slicer cannot be used to target any iOS app downloaded from the App Store.
 
 ### Filtering of Apple Applications
 
