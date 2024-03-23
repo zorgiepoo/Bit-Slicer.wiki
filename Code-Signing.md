@@ -3,12 +3,15 @@
 Below are instructons on how to create a self-signed certificate Bit Slicer uses in its Debug scheme. These instructions are derived from [lldb's guide on code signing](https://llvm.org/svn/llvm-project/lldb/trunk/docs/code-signing.txt); the primary difference is that we use *bitslicer_codesign* instead of lldb_codesign. And although requiring to reboot your computer may be annoying - well, life can be tough..
 
 1. If you have tried this before, first delete all *bitslicer_codesign* items in your keychain, delete all build folders that contain old signed items, and reboot your computer
-2. Open Keychain Access and select *"login"* keychain in the "Keychain" list in the upper left hand corner of the window
+2. Open Keychain Access and select *"login"* keychain in the "Keychain" list in the upper left hand corner of the window. Select the "My Certificates" tab and ensure no item in the table is selected (deselect if necessary). 
 3. Create a new certificate (*Keychain Access -> Certificate Assistant -> Create a Certificate…*)
 4. Set the following settings:
 	* Name = bitslicer_codesign
 	* Identity Type = Self Signed Root
 	* Certificate Type = Codesigning
+
+If you choose to further Override the default settings, you can lengthen the expiration time of the certificate.
+
 5. Click Create, click Continue, click Done
 6. Click on the *"My Certificates"* category on the left and double click your new *bitslicer_codesign* certificate
 7. Turn down the "Trust" disclosure triangle and change "When using this certificate:" to *Always Trust*. Close the window and enter your login password to update the settings
