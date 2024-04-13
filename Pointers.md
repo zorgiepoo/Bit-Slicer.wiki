@@ -56,7 +56,7 @@ However sometimes if you do not search for a deep enough Max Level, you may not 
 
 ### Searching one level at a time using exact offsets
 
-Until now we have been searching for pointers to variables with offsets that are `<= 2048` (2048 is the default Max Offset). This means that for every pointer expression we found like `[base_address] + offset1` or `[[base_address] + offset1] + offset2`, each `offset1`, `offset2`, `offsetN` match `0 <= offsetX <= 2048`. For this game, `2048` is large enough to find the pointers we want to find. `2048` is a reasonably large default but it is possible some games may require even larger offsets. However also note that larger offsets may increase the searching time.
+Until now we have been searching for pointers to variables with offsets that are `≤ 2048` (2048 is the default Max Offset). This means that for every pointer expression we found like `[base_address] + offset1` or `[[base_address] + offset1] + offset2`, each `offset1`, `offset2`, `offsetN` match `0 ≤ offsetX ≤ 2048`. For this game, `2048` is large enough to find the pointers we want to find. `2048` is a reasonably large default but it is possible some games may require even larger offsets. However also note that larger offsets may increase the searching time.
 
 To better eliminate false results, we can also search for exact offsets if we are able to find them. Note this approach assumes you are familiar with [[watching variable accesses|Watching Variable Accesses]].
 
@@ -65,12 +65,12 @@ To better eliminate false results, we can also search for exact offsets if we ar
 3. Go back to the game and advance your score but do not let the player hit an obstacle. 
 4. Go back to Bit Slicer. You will see Bit Slicer found an instruction that stores a value to the player's score (like `str w22, [x7, #0x10]`). Add this instruction to the table. Note that this instruction stores a result to `x7 + 0x10` and the offset is `0x10`.
 5. Change the search type from `value` to `address` in the toolbar. Bit Slicer should populate the search field automatically with the variable address that you found. In cases that the search address is not populated, select the variable you found and click _Variable -> Search Pointers to Variable_ from the menubar. This is also an available option if you right click on the variable.
-6. Change the `Offset` operator from `<=` to `=` and type in `0x10` as the offset.
+6. Change the `Offset` operator from `Offset ≤` to `Offset =` and type in `0x10` as the offset.
 7. Search for the memory address. Bit Slicer should only return a couple one-level results back. Try to reason about which one is valid if possible (likely it is the one annotated with `Malloc`). Because the variable found does not use a static base address, we will recurse deeper again.
 8. Select the one-level pointer found and click `Variable > Watch Variable > Watch Write Accesses to Base Address…` in the menubar. This option is also available when right clicking on the variable. 
 9. Go back to the game. Run into an obstacle to make the player lose and Play Again.
 10. Go back to Bit Slicer. You will see Bit Slicer found an instruction that stores a new value to the first pointer variable we found (like `str x0, [x3, #8]`). Add this instruction to the table. Note that this instruction stores a result to `x3 + 8` and the offset is `8`.
-11. Bump the Max Levels from `1` to `2` and set the `Offset = 8`. Note you will need to change the operator from `<=` to `=` again because by default Bit Slicer assumes you may not know the next exact offset to search for.
+11. Bump the Max Levels from `1` to `2` and set the `Offset = 8`. Note you will need to change the operator from `Offset ≤` to `Offset =` again because by default Bit Slicer assumes you may not know the next exact offset to search for.
 12. Because the memory address of the player's score changed when the player lost, we will need to update the address to search. Select the one-level pointer variable that is still pointing to the player's score. Click `Variable > Search Pointers to Variable` from the menubar to update the address to search for in the search field.
 13. Search for the memory address. You will find that only one or very few two-level pointer results are returned back.
 14. Quit the game and launch the app again. Play a game, advance your score, and go back to Bit Slicer. 
