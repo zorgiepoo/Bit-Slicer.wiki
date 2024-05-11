@@ -28,4 +28,4 @@ See below for a list of functions provided so far.
 - [[Watching Accesses|Debug watching accesses]]
 - [[Instruction Breakpoints|Debug instruction breakpoints]]
 - [[Registering Hotkeys|Debug register hotkeys]]
-- [[Accessing Variables|Accessing variables]]
+- [[Accessing Labeled Variables|Accessing labeled variables]]
