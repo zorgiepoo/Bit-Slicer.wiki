@@ -25,11 +25,11 @@ For integers, there are two modes available. Signed integers can represent negat
 
 ## Pointers
 
-[[Pointers]] are memory addresses. Often times in programs, there are pointer variables which are simply variables whose value is a memory address to another variable in the program.
+[[Pointers]] are memory addresses. Often times, there are pointer variables which are variables whose value is a memory address to another variable in the program.
 
 Variables can be edited in an advanced manner by going to *Variable -> Edit Variable Address*. An expression such as [0x1BE28] will be substituted with the pointer value read from 0x1BE28. This is also flexible allowing nesting and mathematical expressions such as [[0x1BE28] + 0x8] - 0x4].
 
-When searching for pointers, use the pointer data type.
+Please see [[Pointers]] for more information on searching them.
 
 ## Byte Arrays
 
@@ -52,4 +52,4 @@ A tidbit about little endian is that integers of larger size can be represented 
 
 Therefore one can search for a 8-bit integer as long as the value fits inside a 8-bit range, and could retrieve results even if the data type of the desired variable is actually of bigger size.
 
-Fortunately, Intel processors, which is what Macs are based on nowadays, prefer little endian, which is what will be most commonly seen.
+Fortunately, Macs prefer little endian these days, which is what will be most commonly seen.
