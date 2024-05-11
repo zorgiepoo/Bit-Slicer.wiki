@@ -22,6 +22,16 @@ The active checkbox next to a variable can have different meanings based on cont
 
 When opening a document, scripts and frozen variables will never be active, meaning it's not possible for an automatic modification to occur without the user's permission.
 
+## Labeled Variables
+
+*Note: Labeled variables are only available in version 1.8, which is currently in alpha and development*
+
+A variable can be assigned a custom label (*Variable -> Edit Variable Label…*), which can then be referenced by other variables or through Scripting. For example, if a label `PositionX` is assigned to one variable, a second variable can set its address to `label("PositionX") + 0x4` to reference it and set its address relative to `PositionX`. The second variable can then be optionally assigned a second label as `PositionY`.
+
+Multiple variables can be selected and assigned custom labels for batch assignment of labels (*Variable -> Edit Variable Labels…*). Variables cannot share the same label, so when editing multiple variables, `$n` must be used as a placeholder that will be replaced with an incrementing index starting from 0. Batch assigning labels to multiple variables can be useful for providing them access through Scripting.
+
+Variables in the search window can also be dragged and dropped onto a variable that has a label to relate them to each other. These variable addresses will be automatically set to an address relative to the labeled variable address. If the variables being dragged do not already have a meaningful address set, their new addresses will be assigned in an incremental fashion. For example, if you create two new float variables (*Variable -> Add Variable*) and drag & drop them onto a labeled float variable, their new addresses will be `0x4` and `0x8` ahead of the labeled variable.
+
 ## Description Annotations
 When searching for values, Bit Slicer tries to grab as much information from a variable as possible, and annotates the information in the variable's description column.
 
