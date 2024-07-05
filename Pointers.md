@@ -11,7 +11,7 @@ If the memory address is static to the program, Bit Slicer will use a `base(...)
 
 ## Finding pointers to variables
 
-This guide assumes you are using a [pre-release version of Bit Slicer 1.8](https://github.com/zorgiepoo/Bit-Slicer/releases) which is still in development.
+This guide assumes you are using Bit Slicer 1.8 or later.
 
 I wrote a small game, [DodgeDanger](https://github.com/zorgiepoo/dodgedanger/releases/latest/download/DodgeDanger-macOS.tar.xz) ([source code](https://github.com/zorgiepoo/dodgedanger)) to help understand the process of finding pointers to variables. This game requires macOS 11.0 or later.
 
