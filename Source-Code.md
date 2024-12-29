@@ -1,5 +1,5 @@
 ## Building from Xcode
-If the project is not simple to build, please file a bug. There used to be a setup process that involved setting up a self-signed certificate for development, but this process is no longer required.
+If the project is not simple to build for development, please file a bug. There used to be a setup process that involved setting up a self-signed certificate for development, but this process is no longer required.
 
 Building is only supported using the latest SDK.
 
