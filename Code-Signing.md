@@ -1,6 +1,6 @@
 # Creating a Self-signed Certificate (OLD)
 
-**Note: These setup instructions are no longer required from Bit Slicer 1.8.1 onwards. An ad-hoc signature is used instead. **
+**Note: These setup instructions are no longer required from Bit Slicer 1.8.1 onwards. An ad-hoc signature is used instead.**
 
 Below are instructons on how to create a self-signed certificate Bit Slicer uses in its Debug scheme. These instructions are derived from [lldb's guide on code signing](https://llvm.org/svn/llvm-project/lldb/trunk/docs/code-signing.txt); the primary difference is that we use *bitslicer_codesign* instead of lldb_codesign. And although requiring to reboot your computer may be annoying - well, life can be tough..
 
