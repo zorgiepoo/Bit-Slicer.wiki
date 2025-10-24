@@ -14,9 +14,9 @@ In your *callback*, you can also use *debug.writeRegisters* to alter the halted 
 
 To remove your breakpoint, call *debug.removeBreakpoint* and pass in the *memoryAddress* to remove. Note that all breakpoints will automatically be removed when a script is disabled, so there's no need to remove them in your finish method.
 
-*debug.addBreakpoint* raises *bitslicer.DebuggerError* if a breakpoint could not be added to the instruction located at *memoryAddress*, or raises *ValueError* if *callback* is not callable.
-
 As of Bit Slicer 1.9 and later, *hardware* indicates whether a Hardware breakpoint should be used (as opposed to software). Defaults to False.
+
+*debug.addBreakpoint* raises *bitslicer.DebuggerError* if a breakpoint could not be added to the instruction located at *memoryAddress*, or raises *ValueError* if *callback* is not callable.
 
 *debug.removeBreakpoint* raises *bitslicer.DebuggerError* if the instruction located at *memoryAddress* could not be parsed.
 
