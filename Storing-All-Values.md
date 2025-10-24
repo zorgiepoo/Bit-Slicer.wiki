@@ -3,7 +3,7 @@ A user can store a snapshot of a program's memory at any given time, and can mak
 
 ## Example Procedures
 
-1. My player's health bar is at full health. I take a snapshot by storing all values - this can be done by hitting the Store Values button next to the search field. Initially the button looks like an empty bucket waiting to be filled with value. Once it's clicked, a variable `$StoredValue` shows up in the search field.
+1. My player's health bar is at full health. I take a snapshot by storing all values - this can be done by hitting the Store Values button next to the search field. Initially the button looks like an empty container waiting to be filled with value. Once it's clicked, a variable `$StoredValue` shows up in the search field.
 2. I decrease my health by injuring myself. I search for all values that are **less than** the stored values (where I was at full health)
 3. I heal myself to full health with a health pack. I search for all values that are **equal** to the stored values (where I was at full health)
 4. Rinse and Repeat.
