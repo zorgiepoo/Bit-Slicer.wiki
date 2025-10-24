@@ -2,7 +2,7 @@
 Breakpoints are used to halt execution of a program at certain point in order to inspect the program's current state and step through its execution.
 
 ## Configuring Breakpoints
-In the Debugger Window, breakpoints are set with the "Break" checkboxes in the table. Once they are set, when a running program hits the breakpoint, the program will be paused.
+In the Debugger Window, breakpoints are set with the "Break" checkboxes in the table. Once they are set, when a running program hits the breakpoint, the program will halt execution.
 
 ## When a Breakpoints is hit, then what..?
 When a breakpoint is hit, one can inspect the registers in the thread that was hit and inspect the backtrace to follow the program's execution.
@@ -27,3 +27,7 @@ Here are examples of valid expressions:
 * `vm.readInt8(eax + esi + 0x432) in [1, 4]`
 
 These expressions are evaluated with Python, and the methods belonging to the *vm object* are accessible as documented in the [[Scripting Functions]] reference. Registers that are displayed in the debugger when a breakpoint hits are also accessible.
+
+## Hardware Breakpoints
+
+Normally software breakpoints are used but in Bit Slicer 1.9 and later, hardware breakpoints can be opted into by holding option while adding a breakpoint. Hardware breakpoints are a bit more efficient but more limited. Software breakpoints are recommended for general use.
