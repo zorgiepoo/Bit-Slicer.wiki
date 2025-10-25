@@ -3,7 +3,7 @@ Scripts allow you to create and run code in order to make modifications (e.g, sc
 
 Bit Slicer uses Python for writing scripts. Before proceeding further, it may be a good idea to read up on the language a bit, otherwise feel free trying to barge in. 
 
-Using a programming editor such as Xcode, TextMate 2.0, TextWrangler, or Sublime Text is also necessary. Avoid non-programming editors like TextEdit.
+Using a programming editor such as Xcode, TextMate, BBEdit, Sublime Text, or Visual Studio Code is also necessary. Avoid non-programming editors like TextEdit.
 
 ## Your First Script
 1. Create a new document in Bit Slicer. Choose an appropriate target application.
